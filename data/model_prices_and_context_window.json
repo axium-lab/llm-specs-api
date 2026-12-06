@@ -14684,6 +14684,7 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "provider": "azure_ai",
+        "token_count_tool_template": "grok-4.3",
         "token_count_tool_framing": 27,
         "max_input_tokens": 200000,
         "max_output_tokens": 8192,
@@ -14708,6 +14709,7 @@
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
         "provider": "azure_ai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 200000,
         "max_output_tokens": 128000,
         "mode": "chat",
@@ -14730,6 +14732,7 @@
         "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement",
         "input_cost_per_token": 0.00000125,
         "provider": "azure_ai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 262000,
         "max_output_tokens": 8192,
         "mode": "chat",
@@ -14751,6 +14754,7 @@
         "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement",
         "input_cost_per_token": 0.00000125,
         "provider": "azure_ai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 262000,
         "max_output_tokens": 8192,
         "mode": "chat",
@@ -14771,6 +14775,7 @@
         "input_cost_per_token": 2e-7,
         "output_cost_per_token": 5e-7,
         "provider": "azure_ai",
+        "token_count_tool_template": "grok-4.1",
         "token_count_framing": 161,
         "token_count_tool_framing": 314,
         "token_count_responses_framing": 167,
@@ -14792,6 +14797,7 @@
         "input_cost_per_token": 2.2e-7,
         "output_cost_per_token": 5.5e-7,
         "provider": "azure_ai",
+        "token_count_tool_template": "grok-4.1",
         "token_count_framing": 161,
         "token_count_tool_framing": 314,
         "token_count_responses_framing": 167,
@@ -14813,6 +14819,7 @@
         "input_cost_per_token": 2.2e-7,
         "output_cost_per_token": 5.5e-7,
         "provider": "azure_ai",
+        "token_count_tool_template": "grok-4.1",
         "token_count_framing": 161,
         "token_count_tool_framing": 314,
         "token_count_responses_framing": 167,
@@ -14834,6 +14841,7 @@
         "input_cost_per_token": 2e-7,
         "output_cost_per_token": 5e-7,
         "provider": "azure_ai",
+        "token_count_tool_template": "grok-4.1",
         "token_count_framing": 149,
         "token_count_tool_framing": 302,
         "token_count_responses_framing": 145,
@@ -14856,6 +14864,7 @@
         "input_cost_per_token": 2.2e-7,
         "output_cost_per_token": 5.5e-7,
         "provider": "azure_ai",
+        "token_count_tool_template": "grok-4.1",
         "token_count_framing": 149,
         "token_count_tool_framing": 302,
         "token_count_responses_framing": 145,
@@ -14878,6 +14887,7 @@
         "input_cost_per_token": 2.2e-7,
         "output_cost_per_token": 5.5e-7,
         "provider": "azure_ai",
+        "token_count_tool_template": "grok-4.1",
         "token_count_framing": 149,
         "token_count_tool_framing": 302,
         "token_count_responses_framing": 145,
@@ -16119,6 +16129,8 @@
         "mode": "chat",
         "output_cost_per_token": 2.6e-7,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-7b-instruct.md",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/eu-west-3/mistral.mistral-large-2402-v1:0": {
@@ -16129,6 +16141,8 @@
         "mode": "chat",
         "output_cost_per_token": 0.0000156,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-large.md",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true
     },
     "bedrock/eu-west-3/mistral.mixtral-8x7b-instruct-v0:1": {
@@ -16142,6 +16156,8 @@
         "mode": "chat",
         "output_cost_per_token": 9.1e-7,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mixtral-8x7b-instruct.md",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/eu-south-1/minimax.minimax-m2.1": {
@@ -16499,6 +16515,8 @@
         "mode": "chat",
         "output_cost_per_token": 2e-7,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-7b-instruct.md",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/us-east-1/mistral.mistral-large-2402-v1:0": {
@@ -16509,6 +16527,8 @@
         "mode": "chat",
         "output_cost_per_token": 0.000012,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-large.md",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true
     },
     "bedrock/us-east-1/mistral.mixtral-8x7b-instruct-v0:1": {
@@ -16522,6 +16542,8 @@
         "mode": "chat",
         "output_cost_per_token": 7e-7,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mixtral-8x7b-instruct.md",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/us-east-1/deepseek.v3.2": {
@@ -17188,6 +17210,8 @@
         "mode": "chat",
         "output_cost_per_token": 2e-7,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-7b-instruct.md",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/us-west-2/mistral.mistral-large-2402-v1:0": {
@@ -17198,6 +17222,8 @@
         "mode": "chat",
         "output_cost_per_token": 0.000012,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-large.md",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true
     },
     "bedrock/us-west-2/mistral.mixtral-8x7b-instruct-v0:1": {
@@ -17211,6 +17237,8 @@
         "mode": "chat",
         "output_cost_per_token": 7e-7,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mixtral-8x7b-instruct.md",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/us-west-2/deepseek.v3.2": {
@@ -24606,6 +24634,7 @@
         "input_cost_per_token": 0.00000199998,
         "input_dbu_cost_per_token": 0.000035714,
         "provider": "databricks",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "metadata": {
             "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU, less the 20% promotional discount Databricks applies to this model until January 31, 2027. From February 1, 2027 the regular rates apply: input 35.714, output 107.143, and cache read 8.929 DBU per 1M tokens. The '*_dbu_cost_per_token' fields are the published DBU rates before the discount and are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
@@ -27587,6 +27616,7 @@
         "supports_tool_choice": false
     },
     "eu.mistral.pixtral-large-2502-v1:0": {
+        "bedrock_invoke_takes_openai_chat_body": false,
         "input_cost_per_token": 0.000002,
         "provider": "bedrock_converse",
         "max_input_tokens": 128000,
@@ -27594,6 +27624,7 @@
         "mode": "chat",
         "output_cost_per_token": 0.000006,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-pixtral-large.md",
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true,
         "supports_tool_choice": false
     },
@@ -29900,6 +29931,15 @@
         "metadata": {
             "comment": "image-to-3D, returns a GLB mesh; priced by the request's resolution field (default 1024); served through the /fal_ai pass-through route"
         }
+    },
+    "fal_ai/fal-ai/rife/exr": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "frame interpolation between OpenEXR frames; fal bills $0.00025 per megapixel of generated frames (source frames are not billed) and reports the megapixel count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+        },
+        "mode": "image_generation",
+        "output_cost_per_billable_unit": 0.00025,
+        "source": "https://fal.ai/models/fal-ai/rife/exr"
     },
     "fal_ai/fal-ai/hunyuan3d-v3/text-to-3d": {
         "provider": "fal_ai",
@@ -33493,6 +33533,7 @@
         "supports_parallel_function_calling": true,
         "supports_prompt_caching": true,
         "supports_response_schema": true,
+        "supports_speech_metadata": true,
         "supports_system_messages": true,
         "supports_tool_choice": true,
         "supports_vision": true,
@@ -34608,6 +34649,7 @@
         "supported_endpoints": [
             "/v1/audio/speech"
         ],
+        "supports_speech_metadata": false,
         "tpm": 4000000,
         "rpm": 10,
         "supports_audio_input": false,
@@ -35869,6 +35911,7 @@
         "supports_function_calling": false,
         "supports_prompt_caching": true,
         "supports_response_schema": false,
+        "supports_speech_metadata": false,
         "supports_system_messages": true,
         "supports_tool_choice": true,
         "supports_vision": false,
@@ -42577,7 +42620,8 @@
         "supports_prompt_caching": true,
         "supports_reasoning": true,
         "supports_system_messages": true,
-        "supports_tool_choice": true
+        "supports_tool_choice": true,
+        "supports_vision": true
     },
     "gpt-realtime-2.1-mini": {
         "cache_creation_input_audio_token_cost": 3e-7,
@@ -42615,7 +42659,8 @@
         "supports_prompt_caching": true,
         "supports_reasoning": true,
         "supports_system_messages": true,
-        "supports_tool_choice": true
+        "supports_tool_choice": true,
+        "supports_vision": true
     },
     "gpt-realtime-mini": {
         "cache_creation_input_audio_token_cost": 3e-7,
@@ -45917,6 +45962,7 @@
         ]
     },
     "mistral.devstral-2-123b": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "successor_model": "mistral/mistral-medium-3-5",
         "deprecation_date": "2027-03-30",
         "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
@@ -45941,6 +45987,7 @@
         "supports_vision": false
     },
     "mistral.magistral-small-2509": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "input_cost_per_token": 5e-7,
         "input_cost_per_token_batches": 2.5e-7,
         "input_cost_per_token_flex": 2.5e-7,
@@ -45962,6 +46009,7 @@
         "supports_vision": true
     },
     "mistral.ministral-3-14b-instruct": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "input_cost_per_token": 2e-7,
         "input_cost_per_token_batches": 1e-7,
         "input_cost_per_token_flex": 1e-7,
@@ -45984,6 +46032,7 @@
         "supports_vision": true
     },
     "mistral.ministral-3-3b-instruct": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "input_cost_per_token": 1e-7,
         "input_cost_per_token_batches": 5e-8,
         "input_cost_per_token_flex": 5e-8,
@@ -46006,6 +46055,7 @@
         "supports_vision": true
     },
     "mistral.ministral-3-8b-instruct": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "input_cost_per_token": 1.5e-7,
         "input_cost_per_token_batches": 7e-8,
         "input_cost_per_token_flex": 7e-8,
@@ -46028,6 +46078,7 @@
         "supports_vision": true
     },
     "mistral.mistral-7b-instruct-v0:2": {
+        "bedrock_invoke_takes_openai_chat_body": false,
         "successor_model": "mistral.ministral-3-8b-instruct",
         "deprecation_date": "2027-03-30",
         "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-7b-instruct.md",
@@ -46038,9 +46089,12 @@
         "mode": "chat",
         "output_cost_per_token": 2e-7,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-7b-instruct.md",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "mistral.mistral-large-2402-v1:0": {
+        "bedrock_invoke_takes_openai_chat_body": false,
         "input_cost_per_token": 0.000004,
         "provider": "bedrock",
         "max_input_tokens": 32000,
@@ -46048,9 +46102,12 @@
         "mode": "chat",
         "output_cost_per_token": 0.000012,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-large.md",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true
     },
     "mistral.mistral-large-2407-v1:0": {
+        "bedrock_invoke_takes_openai_chat_body": false,
         "input_cost_per_token": 0.000002,
         "provider": "bedrock",
         "max_input_tokens": 128000,
@@ -46058,10 +46115,12 @@
         "mode": "chat",
         "output_cost_per_token": 0.000006,
         "source": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/bedrock/USD/current/bedrock.json",
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true,
         "supports_tool_choice": true
     },
     "mistral.mistral-large-3-675b-instruct": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "input_cost_per_token": 5e-7,
         "input_cost_per_token_batches": 2.5e-7,
         "input_cost_per_token_flex": 2.5e-7,
@@ -46077,6 +46136,7 @@
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json",
         "supports_audio_input": false,
         "supports_function_calling": true,
+        "supports_logit_bias": false,
         "supports_system_messages": true,
         "supports_native_structured_output": true,
         "supports_response_schema": true,
@@ -46084,6 +46144,7 @@
         "supports_vision": true
     },
     "mistral.mistral-small-2402-v1:0": {
+        "bedrock_invoke_takes_openai_chat_body": false,
         "input_cost_per_token": 0.000001,
         "input_cost_per_token_batches": 5e-7,
         "provider": "bedrock",
@@ -46093,9 +46154,12 @@
         "output_cost_per_token": 0.000003,
         "output_cost_per_token_batches": 0.0000015,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mistral-small.md",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true
     },
     "mistral.mixtral-8x7b-instruct-v0:1": {
+        "bedrock_invoke_takes_openai_chat_body": false,
         "successor_model": "mistral/mistral-small-2603",
         "deprecation_date": "2027-03-30",
         "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mixtral-8x7b-instruct.md",
@@ -46106,9 +46170,12 @@
         "mode": "chat",
         "output_cost_per_token": 7e-7,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-mixtral-8x7b-instruct.md",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "mistral.voxtral-mini-3b-2507": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "successor_model": "mistral/voxtral-mini-2602",
         "deprecation_date": "2027-03-30",
         "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
@@ -46130,6 +46197,7 @@
         "supports_native_structured_output": true
     },
     "mistral.voxtral-small-24b-2507": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "deprecation_date": "2027-03-30",
         "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
         "input_cost_per_token": 1e-7,
@@ -49713,6 +49781,7 @@
     "oci/xai.grok-4.1-fast": {
         "input_cost_per_token": 0.000005,
         "provider": "oci",
+        "token_count_tool_template": "grok-4.1",
         "max_input_tokens": 131072,
         "max_output_tokens": 131072,
         "mode": "chat",
@@ -49724,6 +49793,7 @@
     "oci/xai.grok-4.20": {
         "input_cost_per_token": 0.000003,
         "provider": "oci",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 131072,
         "max_output_tokens": 131072,
         "mode": "chat",
@@ -49736,6 +49806,7 @@
     "oci/xai.grok-4.20-multi-agent": {
         "input_cost_per_token": 0.000003,
         "provider": "oci",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 131072,
         "max_output_tokens": 131072,
         "mode": "chat",
@@ -49750,6 +49821,7 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "provider": "oci",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -49765,6 +49837,7 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "provider": "oci",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -49781,6 +49854,7 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "provider": "oci",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -49796,6 +49870,7 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "provider": "oci",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -50992,6 +51067,7 @@
     },
     "perplexity/xai/grok-4-1-fast-non-reasoning": {
         "provider": "perplexity",
+        "token_count_tool_template": "grok-4.1",
         "mode": "responses",
         "supports_web_search": true,
         "supports_reasoning": false,
@@ -51140,6 +51216,7 @@
         "supports_reasoning": true
     },
     "qwen.qwen3-coder-480b-a35b-v1:0": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "successor_model": "qwen.qwen3-coder-next",
         "deprecation_date": "2027-03-30",
         "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-480b-a35b-instruct.html",
@@ -51154,12 +51231,14 @@
         "output_cost_per_token_flex": 9e-7,
         "output_cost_per_token_priority": 0.00000315,
         "supports_function_calling": true,
+        "supports_logit_bias": false,
         "supports_reasoning": true,
         "supports_tool_choice": true,
         "supports_native_structured_output": true,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-480b-a35b-instruct.html"
     },
     "qwen.qwen3-235b-a22b-2507-v1:0": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "input_cost_per_token": 2.2e-7,
         "input_cost_per_token_flex": 1.1e-7,
         "input_cost_per_token_priority": 3.85e-7,
@@ -51179,6 +51258,7 @@
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-235b-a22b-2507.html"
     },
     "qwen.qwen3-coder-30b-a3b-v1:0": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "successor_model": "qwen.qwen3-coder-next",
         "deprecation_date": "2027-03-30",
         "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
@@ -51196,11 +51276,13 @@
         "output_cost_per_token_priority": 0.00000105,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json",
         "supports_function_calling": true,
+        "supports_logit_bias": false,
         "supports_reasoning": true,
         "supports_tool_choice": true,
         "supports_native_structured_output": true
     },
     "qwen.qwen3-32b-v1:0": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "input_cost_per_token": 1.5e-7,
         "input_cost_per_token_batches": 7.5e-8,
         "input_cost_per_token_flex": 7.5e-8,
@@ -51215,11 +51297,13 @@
         "output_cost_per_token_priority": 0.00000105,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json",
         "supports_function_calling": true,
+        "supports_logit_bias": false,
         "supports_reasoning": true,
         "supports_tool_choice": true,
         "supports_native_structured_output": true
     },
     "qwen.qwen3-next-80b-a3b": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "input_cost_per_token": 1.4e-7,
         "input_cost_per_token_flex": 7e-8,
         "input_cost_per_token_priority": 2.6e-7,
@@ -51351,6 +51435,7 @@
         "supports_vision": false
     },
     "qwen.qwen3-vl-235b-a22b": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "input_cost_per_token": 5.3e-7,
         "input_cost_per_token_batches": 2.6e-7,
         "input_cost_per_token_flex": 2.6e-7,
@@ -51372,6 +51457,7 @@
         "supports_response_schema": false
     },
     "qwen.qwen3-coder-next": {
+        "bedrock_invoke_takes_openai_chat_body": true,
         "input_cost_per_token": 5e-7,
         "input_cost_per_token_batches": 2.5e-7,
         "input_cost_per_token_flex": 2.5e-7,
@@ -55151,6 +55237,7 @@
         "supports_bedrock_runtime_chat_completions_tools_with_reasoning": true,
         "supports_bedrock_runtime_chat_completions_response_format": true,
         "provider": "bedrock_converse",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -55600,6 +55687,7 @@
         "supports_tool_choice": false
     },
     "us.mistral.pixtral-large-2502-v1:0": {
+        "bedrock_invoke_takes_openai_chat_body": false,
         "input_cost_per_token": 0.000002,
         "provider": "bedrock_converse",
         "max_input_tokens": 128000,
@@ -55607,6 +55695,7 @@
         "mode": "chat",
         "output_cost_per_token": 0.000006,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-mistral-ai-pixtral-large.md",
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true,
         "supports_tool_choice": false
     },
@@ -59395,6 +59484,7 @@
         "cache_read_input_token_cost": 5e-8,
         "input_cost_per_token": 2e-7,
         "provider": "vertex_ai",
+        "token_count_tool_template": "grok-4.1",
         "max_input_tokens": 128000,
         "max_output_tokens": 128000,
         "mode": "chat",
@@ -59411,6 +59501,7 @@
         "cache_read_input_token_cost": 5e-8,
         "input_cost_per_token": 2e-7,
         "provider": "vertex_ai",
+        "token_count_tool_template": "grok-4.1",
         "max_input_tokens": 128000,
         "max_output_tokens": 128000,
         "mode": "chat",
@@ -59430,6 +59521,7 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "provider": "vertex_ai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 2000000,
         "max_output_tokens": 2000000,
         "mode": "chat",
@@ -59449,6 +59541,7 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "provider": "vertex_ai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 2000000,
         "max_output_tokens": 2000000,
         "mode": "chat",
@@ -59469,6 +59562,7 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "provider": "vertex_ai",
+        "token_count_tool_template": "grok-4.3",
         "token_count_framing": 328,
         "token_count_tool_framing": 372,
         "max_input_tokens": 200000,
@@ -59490,6 +59584,7 @@
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
         "provider": "vertex_ai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 524288,
         "max_output_tokens": 524288,
         "mode": "chat",
@@ -60294,6 +60389,7 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "responses",
@@ -60322,6 +60418,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -60349,6 +60448,9 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_batches": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -60378,6 +60480,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 177,
+        "token_count_tool_framing": 207,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -60409,6 +60514,7 @@
         "input_cost_per_token_above_200k_tokens_batches": 0.000002,
         "input_cost_per_token_batches": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
         "token_count_framing": 185,
         "token_count_tool_framing": 214,
         "max_input_tokens": 1000000,
@@ -60442,6 +60548,7 @@
         "input_cost_per_token_above_200k_tokens_batches": 0.000002,
         "input_cost_per_token_batches": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
         "token_count_framing": 185,
         "token_count_tool_framing": 214,
         "max_input_tokens": 1000000,
@@ -60471,6 +60578,9 @@
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 1208,
+        "token_count_tool_framing": 1236,
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -60496,6 +60606,9 @@
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 1208,
+        "token_count_tool_framing": 1236,
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -60521,6 +60634,9 @@
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 1208,
+        "token_count_tool_framing": 1236,
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -60550,6 +60666,9 @@
         "input_cost_per_token_above_200k_tokens_batches": 0.0000032,
         "input_cost_per_token_batches": 0.0000016,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 1208,
+        "token_count_tool_framing": 1236,
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -60581,6 +60700,9 @@
         "input_cost_per_token_above_200k_tokens_batches": 0.0000032,
         "input_cost_per_token_batches": 0.0000016,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 1208,
+        "token_count_tool_framing": 1236,
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -65434,6 +65556,7 @@
         "supported_endpoints": [
             "/v1/audio/speech"
         ],
+        "supports_speech_metadata": false,
         "tpm": 4000000,
         "rpm": 10,
         "supports_function_calling": false,
@@ -65458,7 +65581,8 @@
         "supported_endpoints": [
             "/v1/audio/speech"
         ],
-        "supports_prompt_caching": false
+        "supports_prompt_caching": false,
+        "supports_speech_metadata": true
     },
     "gemini/gemini-3.8-flash-lite-tts": {
         "input_cost_per_token": 5e-7,
@@ -65478,7 +65602,8 @@
         "supported_endpoints": [
             "/v1/audio/speech"
         ],
-        "supports_prompt_caching": false
+        "supports_prompt_caching": false,
+        "supports_speech_metadata": true
     },
     "gemini-2.5-flash-preview-tts": {
         "deprecation_date": "2026-12-18",
@@ -65500,6 +65625,7 @@
         "supports_audio_input": false,
         "supports_function_calling": false,
         "supports_response_schema": false,
+        "supports_speech_metadata": false,
         "supports_web_search": false
     },
     "gemini-flash-latest": {
@@ -67620,6 +67746,7 @@
         "input_cost_per_token_flex": 6.25e-7,
         "input_cost_per_token_priority": 0.0000021875,
         "provider": "bedrock_mantle",
+        "token_count_tool_template": "grok-4.3",
         "token_count_framing": 23,
         "token_count_tool_framing": 216,
         "max_input_tokens": 1048576,
@@ -67649,6 +67776,7 @@
         "input_cost_per_token_flex": 0.0000011,
         "input_cost_per_token_priority": 0.00000385,
         "provider": "bedrock_mantle",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -67804,6 +67932,7 @@
         "supports_bedrock_runtime_chat_completions_tools_with_reasoning": true,
         "supports_bedrock_runtime_chat_completions_response_format": true,
         "provider": "bedrock_converse",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -67831,6 +67960,7 @@
         "supports_bedrock_runtime_chat_completions_tools_with_reasoning": true,
         "supports_bedrock_runtime_chat_completions_response_format": true,
         "provider": "bedrock_converse",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -70749,6 +70879,9 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_batches": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 177,
+        "token_count_tool_framing": 207,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -70779,6 +70912,7 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_batches": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "responses",
@@ -70811,6 +70945,7 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 256000,
         "max_output_tokens": 256000,
         "mode": "chat",
@@ -74569,6 +74704,9 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_batches": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -74600,6 +74738,9 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_batches": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -74631,6 +74772,9 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_batches": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -74931,6 +75075,9 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_batches": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 177,
+        "token_count_tool_framing": 207,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -74961,6 +75108,9 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_batches": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 177,
+        "token_count_tool_framing": 207,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -74991,6 +75141,7 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_batches": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "responses",
@@ -75025,6 +75176,7 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_batches": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "responses",
@@ -77193,6 +77345,7 @@
     "bedrock_mantle/us-gov-west-1/xai.grok-4.3": {
         "use_openai_responses_path": true,
         "provider": "bedrock_mantle",
+        "token_count_tool_template": "grok-4.3",
         "token_count_framing": 23,
         "token_count_tool_framing": 216,
         "max_input_tokens": 1048576,
@@ -77231,6 +77384,7 @@
         "input_cost_per_token_flex": 0.00000132,
         "input_cost_per_token_priority": 0.00000462,
         "provider": "bedrock_mantle",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -77577,6 +77731,7 @@
         "input_cost_per_token_flex": 0.00000132,
         "input_cost_per_token_priority": 0.00000462,
         "provider": "bedrock_mantle",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -78446,6 +78601,8 @@
     },
     "azure/us-gov/gpt-4.1": {
         "cache_read_input_token_cost": 6.88e-7,
+        "deprecation_date": "2027-04-14",
+        "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule-gov",
         "input_cost_per_token": 0.00000275,
         "output_cost_per_token": 0.000011,
         "provider": "azure",
@@ -78476,6 +78633,8 @@
     },
     "azure/us-gov/gpt-4.1-mini": {
         "cache_read_input_token_cost": 1.38e-7,
+        "deprecation_date": "2027-04-14",
+        "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule-gov",
         "input_cost_per_token": 5.5e-7,
         "output_cost_per_token": 0.0000022,
         "provider": "azure",
@@ -78506,6 +78665,8 @@
     },
     "azure/us-gov/gpt-4o": {
         "cache_read_input_token_cost": 0.000001719,
+        "deprecation_date": "2027-04-14",
+        "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule-gov",
         "input_cost_per_token": 0.000003438,
         "output_cost_per_token": 0.00001375,
         "provider": "azure",
@@ -78657,6 +78818,8 @@
         "source": "https://prices.azure.com/api/retail/prices?$filter=armRegionName%20eq%20'usgovvirginia'%20and%20contains(productName,'OpenAI')"
     },
     "azure/us-gov/text-embedding-ada-002": {
+        "deprecation_date": "2027-04-15",
+        "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule-gov",
         "input_cost_per_token": 1.25e-7,
         "provider": "azure",
         "max_input_tokens": 8192,
@@ -78666,6 +78829,8 @@
     },
     "azure/us-gov/gpt-5.1": {
         "cache_read_input_token_cost": 1.71875e-7,
+        "deprecation_date": "2027-07-13",
+        "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule-gov",
         "default_reasoning_effort": "none",
         "input_cost_per_token": 0.00000171875,
         "provider": "azure",
@@ -78700,6 +78865,8 @@
     },
     "azure/us-gov/o3-mini": {
         "cache_read_input_token_cost": 7.57e-7,
+        "deprecation_date": "2026-11-19",
+        "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule-gov",
         "input_cost_per_token": 0.000001513,
         "provider": "azure",
         "max_input_tokens": 200000,
@@ -78713,6 +78880,8 @@
         "supports_vision": false
     },
     "azure/us-gov/text-embedding-3-large": {
+        "deprecation_date": "2027-04-15",
+        "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule-gov",
         "input_cost_per_token": 1.63e-7,
         "provider": "azure",
         "max_input_tokens": 8192,
@@ -78720,6 +78889,8 @@
         "output_cost_per_token": 0
     },
     "azure/us-gov/text-embedding-3-small": {
+        "deprecation_date": "2027-04-15",
+        "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule-gov",
         "input_cost_per_token": 2.5e-8,
         "provider": "azure",
         "max_input_tokens": 8192,
@@ -79118,6 +79289,7 @@
     },
     "perplexity/xai/grok-4.6": {
         "provider": "perplexity",
+        "token_count_tool_template": "grok-4.3",
         "mode": "responses",
         "supports_web_search": true,
         "supports_function_calling": true,
@@ -79131,6 +79303,7 @@
     },
     "perplexity/xai/grok-4.5": {
         "provider": "perplexity",
+        "token_count_tool_template": "grok-4.3",
         "mode": "responses",
         "supports_web_search": true,
         "supports_function_calling": true,
@@ -79144,6 +79317,7 @@
     },
     "perplexity/xai/grok-4.3": {
         "provider": "perplexity",
+        "token_count_tool_template": "grok-4.3",
         "token_count_framing": 204,
         "token_count_tool_framing": 340,
         "mode": "responses",
@@ -79158,6 +79332,7 @@
     },
     "perplexity/xai/grok-4.20-reasoning": {
         "provider": "perplexity",
+        "token_count_tool_template": "grok-4.3",
         "mode": "responses",
         "supports_web_search": true,
         "supports_function_calling": true,
@@ -79170,6 +79345,7 @@
     },
     "perplexity/xai/grok-4.20-non-reasoning": {
         "provider": "perplexity",
+        "token_count_tool_template": "grok-4.3",
         "mode": "responses",
         "supports_web_search": true,
         "supports_function_calling": true,
@@ -79182,6 +79358,7 @@
     },
     "perplexity/xai/grok-4.20-multi-agent": {
         "provider": "perplexity",
+        "token_count_tool_template": "grok-4.3",
         "mode": "responses",
         "supports_web_search": true,
         "supports_function_calling": true,
@@ -79324,7 +79501,8 @@
         "mode": "audio_speech",
         "output_cost_per_audio_token": 0.00001,
         "output_cost_per_token": 0.00001,
-        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+        "supports_speech_metadata": true
     },
     "vertex_ai/gemini-3.1-flash-tts-preview": {
         "input_cost_per_token": 0.000001,
@@ -79333,7 +79511,8 @@
         "mode": "audio_speech",
         "output_cost_per_audio_token": 0.00002,
         "output_cost_per_token": 0.00002,
-        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+        "supports_speech_metadata": true
     },
     "vertex_ai/gemini-3.5-transcribe": {
         "input_cost_per_audio_token": 0.000002,
@@ -81704,6 +81883,7 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.000002,
         "provider": "aihubmix",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 1000000,
         "mode": "chat",
         "output_cost_per_token": 0.000006,
@@ -81718,6 +81898,7 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.000002,
         "provider": "aihubmix",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 1000000,
         "mode": "chat",
         "output_cost_per_token": 0.000006,
@@ -81732,6 +81913,7 @@
         "cache_read_input_token_cost": 5e-7,
         "input_cost_per_token": 0.000002,
         "provider": "aihubmix",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -81747,6 +81929,7 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.000001,
         "provider": "aihubmix",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 256000,
         "max_output_tokens": 256000,
         "mode": "chat",
@@ -82098,6 +82281,8 @@
     },
     "aiand/deepseek-ai/deepseek-v4-pro": {
         "cache_read_input_token_cost": 2.5e-7,
+        "successor_model": "aiand/deepseek-ai/deepseek-v4-pro-0813",
+        "deprecation_date": "2026-12-01",
         "input_cost_per_token": 0.000001,
         "provider": "aiand",
         "max_input_tokens": 1048576,
@@ -82269,6 +82454,8 @@
     },
     "aiand/qwen/qwen3.6-27b": {
         "cache_read_input_token_cost": 2e-7,
+        "successor_model": "aiand/qwen/qwen3.8-27b",
+        "deprecation_date": "2026-12-01",
         "input_cost_per_token": 3.2e-7,
         "provider": "aiand",
         "max_input_tokens": 262144,
@@ -82772,6 +82959,9 @@
         "input_cost_per_token": 0.00000125,
         "input_cost_per_token_batches": 0.000001,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -82801,6 +82991,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -82826,6 +83019,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -82851,6 +83047,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -82876,6 +83075,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 177,
+        "token_count_tool_framing": 207,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -82900,6 +83102,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -82925,6 +83130,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 177,
+        "token_count_tool_framing": 207,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -82949,6 +83157,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -82974,6 +83185,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -82999,6 +83213,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 177,
+        "token_count_tool_framing": 207,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -83023,6 +83240,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -83048,6 +83268,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -83073,6 +83296,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 177,
+        "token_count_tool_framing": 207,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -83097,6 +83323,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -83122,6 +83351,7 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "responses",
@@ -83150,6 +83380,7 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "responses",
@@ -83178,6 +83409,7 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "responses",
@@ -83206,6 +83438,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 177,
+        "token_count_tool_framing": 207,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -83230,6 +83465,9 @@
         "cache_read_input_token_cost": 2e-7,
         "input_cost_per_token": 0.00000125,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 179,
+        "token_count_tool_framing": 209,
         "max_input_tokens": 1000000,
         "max_output_tokens": 1000000,
         "mode": "chat",
@@ -83773,7 +84011,8 @@
         "mode": "audio_speech",
         "output_cost_per_audio_token": 0.00001,
         "output_cost_per_token": 0.00001,
-        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+        "supports_speech_metadata": true
     },
     "vertex_ai/gemini-2.5-pro-tts": {
         "input_cost_per_token": 0.000001,
@@ -83782,7 +84021,8 @@
         "mode": "audio_speech",
         "output_cost_per_audio_token": 0.00002,
         "output_cost_per_token": 0.00002,
-        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+        "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+        "supports_speech_metadata": true
     },
     "anthropic.claude-mythos-5-1": {
         "provider": "bedrock_converse",
@@ -84302,6 +84542,7 @@
         "supports_tool_choice": false
     },
     "mistral.pixtral-large-2502-v1:0": {
+        "bedrock_invoke_takes_openai_chat_body": false,
         "input_cost_per_token": 0.000002,
         "provider": "bedrock_converse",
         "max_input_tokens": 128000,
@@ -84309,6 +84550,7 @@
         "mode": "chat",
         "output_cost_per_token": 0.000006,
         "source": "https://aws.amazon.com/bedrock/pricing/",
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true,
         "supports_tool_choice": false
     },
@@ -84908,6 +85150,7 @@
     "perplexity/xai/grok-4.7": {
         "supports_web_search": true,
         "provider": "perplexity",
+        "token_count_tool_template": "grok-4.3",
         "mode": "responses",
         "supports_function_calling": true,
         "input_cost_per_token": 0.000002,
@@ -86138,6 +86381,7 @@
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
         "provider": "perplexity_orchestrator",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -86162,6 +86406,7 @@
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
         "provider": "perplexity_orchestrator",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -86186,6 +86431,7 @@
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
         "provider": "perplexity_orchestrator",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 65536,
         "mode": "chat",
@@ -86516,6 +86762,7 @@
         "input_cost_per_token_flex": 0.000001,
         "input_cost_per_token_priority": 0.0000035,
         "provider": "bedrock_converse",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 524288,
         "max_output_tokens": 524288,
         "mode": "chat",
@@ -86546,6 +86793,7 @@
         "input_cost_per_token_flex": 0.0000011,
         "input_cost_per_token_priority": 0.00000385,
         "provider": "bedrock_converse",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 524288,
         "max_output_tokens": 524288,
         "mode": "chat",
@@ -86574,6 +86822,7 @@
         "input_cost_per_token_flex": 0.00000132,
         "input_cost_per_token_priority": 0.00000462,
         "provider": "bedrock_converse",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 524288,
         "max_output_tokens": 524288,
         "mode": "chat",
@@ -86874,7 +87123,8 @@
         "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
         "supported_endpoints": [
             "/v1/audio/speech"
-        ]
+        ],
+        "supports_speech_metadata": true
     },
     "vertex_ai/gemini-3.8-flash-lite-tts": {
         "input_cost_per_token": 5e-7,
@@ -86887,7 +87137,8 @@
         "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
         "supported_endpoints": [
             "/v1/audio/speech"
-        ]
+        ],
+        "supports_speech_metadata": true
     },
     "vertex_ai/xai/grok-4.7": {
         "cache_read_input_token_cost": 5e-7,
@@ -86895,6 +87146,7 @@
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
         "provider": "vertex_ai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 524288,
         "max_output_tokens": 524288,
         "mode": "chat",
@@ -87212,6 +87464,7 @@
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
         "provider": "azure_ai",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -88976,6 +89229,7 @@
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
         "provider": "github_copilot",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -88999,6 +89253,7 @@
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
         "provider": "github_copilot",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -89021,6 +89276,7 @@
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
         "provider": "github_copilot",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -89208,6 +89464,7 @@
     },
     "opencode_go/grok-4.7": {
         "provider": "opencode_go",
+        "token_count_tool_template": "grok-4.3",
         "mode": "responses",
         "supported_endpoints": [
             "/v1/responses"
@@ -91796,6 +92053,7 @@
         "input_cost_per_token": 0.000001763,
         "output_cost_per_token": 0.000003528,
         "provider": "kyma",
+        "token_count_tool_template": "grok-4.3",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_vision": true,
@@ -91810,6 +92068,7 @@
         "input_cost_per_token": 0.000001767,
         "output_cost_per_token": 0.000003534,
         "provider": "kyma",
+        "token_count_tool_template": "grok-4.3",
         "mode": "chat",
         "supports_function_calling": false,
         "supports_vision": true,
@@ -91827,6 +92086,7 @@
         "input_cost_per_token_above_200k_tokens": 0.000003375,
         "output_cost_per_token_above_200k_tokens": 0.00000675,
         "provider": "kyma",
+        "token_count_tool_template": "grok-4.3",
         "token_count_framing": 185,
         "token_count_tool_framing": 214,
         "mode": "chat",
@@ -91843,6 +92103,7 @@
         "input_cost_per_token": 0.00000273,
         "output_cost_per_token": 0.000008189,
         "provider": "kyma",
+        "token_count_tool_template": "grok-4.3",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_vision": true,
@@ -91857,6 +92118,7 @@
         "input_cost_per_token": 0.000002758,
         "output_cost_per_token": 0.000008274,
         "provider": "kyma",
+        "token_count_tool_template": "grok-4.3",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_vision": true,
@@ -91872,6 +92134,7 @@
         "cache_read_input_token_cost": 5.4e-7,
         "output_cost_per_token": 0.00000648,
         "provider": "kyma",
+        "token_count_tool_template": "grok-4.3",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_vision": true,
@@ -91889,6 +92152,7 @@
         "input_cost_per_token_above_200k_tokens": 0.0000027,
         "output_cost_per_token_above_200k_tokens": 0.0000054,
         "provider": "kyma",
+        "token_count_tool_template": "grok-4.3",
         "mode": "chat",
         "supports_function_calling": true,
         "supports_vision": true,
@@ -92975,6 +93239,7 @@
         "input_cost_per_token_above_200k_tokens": 0.00000400002,
         "input_dbu_cost_per_token": 0.000035714,
         "provider": "databricks",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "metadata": {
@@ -96690,6 +96955,7 @@
         "cache_read_input_token_cost": 5e-7,
         "input_cost_per_token": 0.000002,
         "provider": "gmi",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 2000000,
         "mode": "chat",
         "output_cost_per_token": 0.000006,
@@ -96971,6 +97237,7 @@
         "input_cost_per_token_flex": 0.00000132,
         "input_cost_per_token_priority": 0.00000462,
         "provider": "bedrock_mantle",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 524288,
         "max_output_tokens": 524288,
         "mode": "chat",
@@ -97018,6 +97285,7 @@
         "input_cost_per_token_flex": 0.00000132,
         "input_cost_per_token_priority": 0.00000462,
         "provider": "bedrock_mantle",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 524288,
         "max_output_tokens": 524288,
         "mode": "chat",
@@ -97047,6 +97315,7 @@
         "input_cost_per_token_flex": 0.0000011,
         "input_cost_per_token_priority": 0.00000385,
         "provider": "bedrock_mantle",
+        "token_count_tool_template": "grok-4.3",
         "max_input_tokens": 524288,
         "max_output_tokens": 524288,
         "mode": "chat",
@@ -116406,6 +116675,8 @@
         "mode": "chat",
         "output_cost_per_token": 2.4e-7,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-south-1/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/ap-south-1/mistral.mistral-large-2402-v1:0": {
@@ -116416,6 +116687,8 @@
         "mode": "chat",
         "output_cost_per_token": 0.0000144,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-south-1/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true
     },
     "bedrock/ap-south-1/mistral.mistral-large-3-675b-instruct": {
@@ -116449,6 +116722,8 @@
         "mode": "chat",
         "output_cost_per_token": 8.4e-7,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-south-1/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/ap-south-1/mistral.voxtral-mini-3b-2507": {
@@ -117108,6 +117383,8 @@
         "mode": "chat",
         "output_cost_per_token": 2.6e-7,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-2/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/ap-southeast-2/mistral.mistral-large-2402-v1:0": {
@@ -117118,6 +117395,8 @@
         "mode": "chat",
         "output_cost_per_token": 0.0000156,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-2/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true
     },
     "bedrock/ap-southeast-2/mistral.mixtral-8x7b-instruct-v0:1": {
@@ -117131,6 +117410,8 @@
         "mode": "chat",
         "output_cost_per_token": 9.1e-7,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ap-southeast-2/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/ap-southeast-2/moonshotai.kimi-k2.5": {
@@ -117810,6 +118091,8 @@
         "mode": "chat",
         "output_cost_per_token": 2.3e-7,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ca-central-1/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/ca-central-1/mistral.mistral-large-2402-v1:0": {
@@ -117820,6 +118103,8 @@
         "mode": "chat",
         "output_cost_per_token": 0.0000138,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ca-central-1/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true
     },
     "bedrock/ca-central-1/mistral.mixtral-8x7b-instruct-v0:1": {
@@ -117833,6 +118118,8 @@
         "mode": "chat",
         "output_cost_per_token": 8.1e-7,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/ca-central-1/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/ca-west-1/amazon.nova-2-lite-v1:0": {
@@ -120027,6 +120314,8 @@
         "mode": "chat",
         "output_cost_per_token": 2.2e-7,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-1/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/eu-west-1/mistral.mistral-large-2402-v1:0": {
@@ -120037,6 +120326,8 @@
         "mode": "chat",
         "output_cost_per_token": 0.000013,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-1/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true
     },
     "bedrock/eu-west-1/mistral.mixtral-8x7b-instruct-v0:1": {
@@ -120050,6 +120341,8 @@
         "mode": "chat",
         "output_cost_per_token": 7.6e-7,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-1/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/eu-west-1/mistral.voxtral-mini-3b-2507": {
@@ -120703,6 +120996,8 @@
         "mode": "chat",
         "output_cost_per_token": 2.6e-7,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-2/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/eu-west-2/mistral.mistral-large-2402-v1:0": {
@@ -120713,6 +121008,8 @@
         "mode": "chat",
         "output_cost_per_token": 0.0000156,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-2/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true
     },
     "bedrock/eu-west-2/mistral.mixtral-8x7b-instruct-v0:1": {
@@ -120726,6 +121023,8 @@
         "mode": "chat",
         "output_cost_per_token": 9.1e-7,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/eu-west-2/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/eu-west-2/moonshotai.kimi-k2.5": {
@@ -121681,6 +121980,8 @@
         "mode": "chat",
         "output_cost_per_token": 3.4e-7,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/sa-east-1/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/sa-east-1/mistral.mistral-large-2402-v1:0": {
@@ -121691,6 +121992,8 @@
         "mode": "chat",
         "output_cost_per_token": 0.0000202,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/sa-east-1/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_function_calling": true
     },
     "bedrock/sa-east-1/mistral.mistral-large-3-675b-instruct": {
@@ -121724,6 +122027,8 @@
         "mode": "chat",
         "output_cost_per_token": 0.00000118,
         "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/20261111013037/sa-east-1/index.json",
+        "supports_bedrock_invoke_messages": false,
+        "supports_bedrock_invoke_prompt": true,
         "supports_tool_choice": true
     },
     "bedrock/sa-east-1/mistral.voxtral-mini-3b-2507": {
@@ -132056,6 +132361,9 @@
         "input_cost_per_token_above_200k_tokens_batches": 0.0000032,
         "input_cost_per_token_batches": 0.0000016,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 1208,
+        "token_count_tool_framing": 1236,
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -132087,6 +132395,9 @@
         "input_cost_per_token_above_200k_tokens_batches": 0.0000032,
         "input_cost_per_token_batches": 0.0000016,
         "provider": "xai",
+        "token_count_tool_template": "grok-4.3",
+        "token_count_framing": 1208,
+        "token_count_tool_framing": 1236,
         "max_input_tokens": 500000,
         "max_output_tokens": 500000,
         "mode": "chat",
@@ -132749,5 +133060,32 @@
             "/v1/images/generations"
         ],
         "supports_vision": true
+    },
+    "fal_ai/baidu/unlimited-svg": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "image-to-SVG vectorization; fal bills $0.1 per 1000 output tokens and reports the output token count divided by 1000 in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+        },
+        "mode": "image_generation",
+        "output_cost_per_billable_unit": 0.1,
+        "source": "https://fal.ai/models/baidu/unlimited-svg"
+    },
+    "fal_ai/kandinsky/image-sr/v2": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "image upscaling; fal bills $0.001 per output megapixel (1024x1024 pixels), rounded up to the next whole megapixel, and reports the megapixel count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+        },
+        "mode": "image_generation",
+        "output_cost_per_billable_unit": 0.001,
+        "source": "https://fal.ai/models/kandinsky/image-sr/v2"
+    },
+    "fal_ai/kandinsky/video-sr/v2": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "video upscaling; fal bills $0.0003 per megapixel of upscaled video (output width x height x frames, 1 megapixel is 1,000,000 pixels) and reports the megapixel count in the x-fal-billable-units header of the completed queue result; served through the /fal_ai pass-through route"
+        },
+        "mode": "image_generation",
+        "output_cost_per_billable_unit": 0.0003,
+        "source": "https://fal.ai/models/kandinsky/video-sr/v2"
     }
 }
