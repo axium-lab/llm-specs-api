@@ -33848,7 +33848,7 @@
     "gemini/gemini-3.1-flash-image-preview": {
         "deprecation_date": "2026-06-25",
         "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
-        "successor_model": "gemini/gemini-nano-banana-2.1",
+        "successor_model": "gemini/gemini-nano-banana-3",
         "input_cost_per_token": 5e-7,
         "input_cost_per_token_batches": 2.5e-7,
         "provider": "gemini",
@@ -34331,7 +34331,7 @@
             "shared_group": "gemini-3"
         },
         "source": "https://ai.google.dev/gemini-api/docs/deprecations",
-        "successor_model": "gemini/gemini-nano-banana-2.1",
+        "successor_model": "gemini/gemini-nano-banana-3",
         "supported_endpoints": [
             "/v1/chat/completions",
             "/v1/images/generations",
@@ -60404,7 +60404,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_response_schema": true,
         "supported_endpoints": [
             "/v1/responses"
@@ -60435,7 +60441,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_response_schema": true
     },
     "xai/grok-4.20-0309-reasoning": {
@@ -60496,7 +60508,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_response_schema": true
     },
     "xai/grok-4.3": {
@@ -60574,9 +60592,13 @@
         ],
         "cache_read_input_token_cost": 3e-7,
         "cache_read_input_token_cost_above_200k_tokens": 6e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 4.8e-7,
+        "cache_read_input_token_cost_batches": 2.4e-7,
         "input_cost_per_image_token": 0.000002,
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
+        "input_cost_per_token_above_200k_tokens_batches": 0.0000032,
+        "input_cost_per_token_batches": 0.0000016,
         "provider": "xai",
         "token_count_tool_template": "grok-4.3",
         "token_count_framing": 1208,
@@ -60586,6 +60608,8 @@
         "mode": "chat",
         "output_cost_per_token": 0.000006,
         "output_cost_per_token_above_200k_tokens": 0.000012,
+        "output_cost_per_token_above_200k_tokens_batches": 0.0000096,
+        "output_cost_per_token_batches": 0.0000048,
         "source": "https://api.x.ai/v1/language-models",
         "supports_function_calling": true,
         "supports_prompt_caching": true,
@@ -60602,9 +60626,13 @@
         ],
         "cache_read_input_token_cost": 3e-7,
         "cache_read_input_token_cost_above_200k_tokens": 6e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 4.8e-7,
+        "cache_read_input_token_cost_batches": 2.4e-7,
         "input_cost_per_image_token": 0.000002,
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
+        "input_cost_per_token_above_200k_tokens_batches": 0.0000032,
+        "input_cost_per_token_batches": 0.0000016,
         "provider": "xai",
         "token_count_tool_template": "grok-4.3",
         "token_count_framing": 1208,
@@ -60614,6 +60642,8 @@
         "mode": "chat",
         "output_cost_per_token": 0.000006,
         "output_cost_per_token_above_200k_tokens": 0.000012,
+        "output_cost_per_token_above_200k_tokens_batches": 0.0000096,
+        "output_cost_per_token_batches": 0.0000048,
         "source": "https://api.x.ai/v1/language-models",
         "supports_function_calling": true,
         "supports_prompt_caching": true,
@@ -60630,9 +60660,13 @@
         ],
         "cache_read_input_token_cost": 3e-7,
         "cache_read_input_token_cost_above_200k_tokens": 6e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 4.8e-7,
+        "cache_read_input_token_cost_batches": 2.4e-7,
         "input_cost_per_image_token": 0.000002,
         "input_cost_per_token": 0.000002,
         "input_cost_per_token_above_200k_tokens": 0.000004,
+        "input_cost_per_token_above_200k_tokens_batches": 0.0000032,
+        "input_cost_per_token_batches": 0.0000016,
         "provider": "xai",
         "token_count_tool_template": "grok-4.3",
         "token_count_framing": 1208,
@@ -60642,6 +60676,8 @@
         "mode": "chat",
         "output_cost_per_token": 0.000006,
         "output_cost_per_token_above_200k_tokens": 0.000012,
+        "output_cost_per_token_above_200k_tokens_batches": 0.0000096,
+        "output_cost_per_token_batches": 0.0000048,
         "source": "https://api.x.ai/v1/language-models",
         "supports_function_calling": true,
         "supports_prompt_caching": true,
@@ -61381,6 +61417,12 @@
         "mode": "image_generation",
         "input_cost_per_image": 0.05,
         "output_cost_per_image": 0.05,
+        "provider_specific_entry": {
+            "runwayml_image": {
+                "output_cost_per_image_720p": 0.05,
+                "output_cost_per_image_1080p": 0.08
+            }
+        },
         "source": "https://docs.dev.runwayml.com/guides/pricing/",
         "supported_modalities": [
             "text",
@@ -61390,7 +61432,7 @@
             "image"
         ],
         "metadata": {
-            "comment": "5 credits per 720p image or 8 credits per 1080p image @ $0.01 per credit. Using 5 credits ($0.05) as base cost"
+            "comment": "5 credits per 720p image or 8 credits per 1080p image @ $0.01 per credit. provider_specific_entry.runwayml_image carries the rate for each resolution, and the base field stays at the 720p rate that released versions, which read only that field, already bill"
         }
     },
     "runwayml/gen4_image_turbo": {
@@ -66941,6 +66983,7 @@
         ],
         "supports_function_calling": true,
         "supports_minimal_reasoning_effort": false,
+        "supports_bedrock_chat_completions_minimal_reasoning_effort": true,
         "supports_tool_choice": true,
         "supports_reasoning": true,
         "supports_xhigh_reasoning_effort": true,
@@ -66969,6 +67012,7 @@
         ],
         "supports_function_calling": true,
         "supports_minimal_reasoning_effort": false,
+        "supports_bedrock_chat_completions_minimal_reasoning_effort": true,
         "supports_tool_choice": true,
         "supports_reasoning": true,
         "supports_xhigh_reasoning_effort": true,
@@ -67000,6 +67044,7 @@
         ],
         "supports_function_calling": true,
         "supports_minimal_reasoning_effort": false,
+        "supports_bedrock_chat_completions_minimal_reasoning_effort": true,
         "supports_tool_choice": true,
         "supports_reasoning": true,
         "supports_xhigh_reasoning_effort": true,
@@ -67031,6 +67076,7 @@
         ],
         "supports_function_calling": true,
         "supports_minimal_reasoning_effort": false,
+        "supports_bedrock_chat_completions_minimal_reasoning_effort": true,
         "supports_tool_choice": true,
         "supports_reasoning": true,
         "supports_xhigh_reasoning_effort": true,
@@ -67062,6 +67108,7 @@
         ],
         "supports_function_calling": true,
         "supports_minimal_reasoning_effort": false,
+        "supports_bedrock_chat_completions_minimal_reasoning_effort": true,
         "supports_tool_choice": true,
         "supports_reasoning": true,
         "supports_xhigh_reasoning_effort": true,
@@ -78992,6 +79039,8 @@
         "output_cost_per_image": 0.08
     },
     "gemini/lyria-realtime-exp": {
+        "deprecation_date": "2026-12-15",
+        "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
         "input_cost_per_token": 0,
         "provider": "gemini",
         "max_input_tokens": 1048576,
@@ -83007,7 +83056,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_prompt_caching": true,
         "supports_response_schema": true
     },
@@ -83035,7 +83090,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_prompt_caching": true,
         "supports_response_schema": true
     },
@@ -83063,7 +83124,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_prompt_caching": true,
         "supports_response_schema": true
     },
@@ -83091,7 +83158,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_response_schema": true
     },
     "xai/grok-4.20-beta-latest-reasoning": {
@@ -83118,7 +83191,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_prompt_caching": true,
         "supports_response_schema": true
     },
@@ -83146,7 +83225,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_response_schema": true
     },
     "xai/grok-4.20-beta-reasoning": {
@@ -83173,7 +83258,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_prompt_caching": true,
         "supports_response_schema": true
     },
@@ -83201,7 +83292,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_prompt_caching": true,
         "supports_response_schema": true
     },
@@ -83229,7 +83326,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_response_schema": true
     },
     "xai/grok-4.20-experimental-beta-0304-reasoning": {
@@ -83256,7 +83359,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_prompt_caching": true,
         "supports_response_schema": true
     },
@@ -83284,7 +83393,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_prompt_caching": true,
         "supports_response_schema": true
     },
@@ -83312,7 +83427,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_response_schema": true
     },
     "xai/grok-4.20-experimental-beta-reasoning-latest": {
@@ -83339,7 +83460,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_prompt_caching": true,
         "supports_response_schema": true
     },
@@ -83366,7 +83493,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_response_schema": true,
         "supported_endpoints": [
             "/v1/responses"
@@ -83395,7 +83528,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_response_schema": true,
         "supported_endpoints": [
             "/v1/responses"
@@ -83424,7 +83563,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_response_schema": true,
         "supported_endpoints": [
             "/v1/responses"
@@ -83454,7 +83599,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_response_schema": true
     },
     "xai/grok-4.20-reasoning-gv2": {
@@ -83481,7 +83632,13 @@
         "input_cost_per_token_above_200k_tokens": 0.0000025,
         "output_cost_per_token_above_200k_tokens": 0.000005,
         "cache_read_input_token_cost_above_200k_tokens": 4e-7,
+        "cache_read_input_token_cost_above_200k_tokens_batches": 3.2e-7,
+        "cache_read_input_token_cost_batches": 1.6e-7,
         "input_cost_per_image_token": 0.00000125,
+        "input_cost_per_token_above_200k_tokens_batches": 0.000002,
+        "input_cost_per_token_batches": 0.000001,
+        "output_cost_per_token_above_200k_tokens_batches": 0.000004,
+        "output_cost_per_token_batches": 0.000002,
         "supports_prompt_caching": true,
         "supports_response_schema": true
     },
@@ -87346,7 +87503,7 @@
         "web_search_billing_unit": "per_query"
     },
     "gemini/nano-banana-latest": {
-        "alias_of": "gemini/gemini-nano-banana-2.1"
+        "alias_of": "gemini/gemini-nano-banana-3"
     },
     "gemini-nano-banana-2.1": {
         "cache_read_input_token_cost": 1.5e-7,
@@ -132709,14 +132866,21 @@
         "output_cost_per_token": 0.000003,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
         "supports_audio_input": false,
+        "supports_bedrock_converse_reasoning_effort_block": true,
         "supports_function_calling": true,
+        "supports_max_reasoning_effort": true,
+        "supports_minimal_reasoning_effort": false,
         "supports_native_structured_output": true,
+        "supports_none_reasoning_effort": false,
         "supports_prompt_caching": true,
         "supports_reasoning": true,
         "supports_response_schema": true,
+        "supports_sampling_params": false,
+        "supports_stop_sequences": false,
         "supports_system_messages": true,
         "supports_tool_choice": true,
-        "supports_vision": false
+        "supports_vision": false,
+        "supports_xhigh_reasoning_effort": true
     },
     "us.amazon.ergo-1.0": {
         "cache_creation_input_token_cost": 0.000001375,
@@ -132729,14 +132893,21 @@
         "output_cost_per_token": 0.0000033,
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
         "supports_audio_input": false,
+        "supports_bedrock_converse_reasoning_effort_block": true,
         "supports_function_calling": true,
+        "supports_max_reasoning_effort": true,
+        "supports_minimal_reasoning_effort": false,
         "supports_native_structured_output": true,
+        "supports_none_reasoning_effort": false,
         "supports_prompt_caching": true,
         "supports_reasoning": true,
         "supports_response_schema": true,
+        "supports_sampling_params": false,
+        "supports_stop_sequences": false,
         "supports_system_messages": true,
         "supports_tool_choice": true,
-        "supports_vision": false
+        "supports_vision": false,
+        "supports_xhigh_reasoning_effort": true
     },
     "us.openai.gpt-6-cyber": {
         "cache_creation_input_token_cost": 0.0000275,
@@ -133130,5 +133301,81 @@
         "supported_output_modalities": [
             "video"
         ]
+    },
+    "databricks/system.ai.amazon-ergo-1-0": {
+        "cache_creation_input_token_cost": 0,
+        "cache_read_input_token_cost": 0,
+        "input_cost_per_token": 0,
+        "provider": "databricks",
+        "max_input_tokens": 868928,
+        "max_output_tokens": 131072,
+        "metadata": {
+            "notes": "Amazon Ergo 1.0 on Databricks is available only through Unity Gateway with the model service name system.ai.amazon-ergo-1-0, served through Amazon Bedrock. Databricks says input and output model tokens are free during the launch and names no end date or regular rate, so this row is priced at zero until Databricks publishes one. Use the input token rate for cache reads and writes because the model docs do not list separate cache rates. Other Unity Gateway fees can apply. Token limits are those of global.amazon.ergo-1.0 because Databricks states none."
+        },
+        "mode": "chat",
+        "output_cost_per_token": 0,
+        "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+        "supported_modalities": [
+            "text"
+        ],
+        "supported_output_modalities": [
+            "text"
+        ],
+        "supports_function_calling": true,
+        "supports_reasoning": true,
+        "supports_tool_choice": true,
+        "supports_vision": false
+    },
+    "gemini/gemini-nano-banana-3": {
+        "input_cost_per_token": 0.0000015,
+        "input_cost_per_token_batches": 7.5e-7,
+        "provider": "gemini",
+        "max_input_tokens": 131072,
+        "max_output_tokens": 65536,
+        "mode": "image_generation",
+        "output_cost_per_image": 0.0336,
+        "output_cost_per_image_token": 0.00003,
+        "output_cost_per_image_token_batches": 0.000015,
+        "output_cost_per_token": 0.0000075,
+        "output_cost_per_token_batches": 0.00000375,
+        "reasoning_effort_levels": [
+            "none",
+            "minimal",
+            "medium",
+            "high"
+        ],
+        "rpm": 100,
+        "search_context_cost_per_query": {
+            "search_context_size_low": 0.014,
+            "search_context_size_medium": 0.014,
+            "search_context_size_high": 0.014
+        },
+        "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-nano-banana-3",
+        "supported_endpoints": [
+            "/v1/chat/completions",
+            "/v1/images/generations",
+            "/v1/images/edits"
+        ],
+        "supported_modalities": [
+            "text",
+            "image",
+            "video"
+        ],
+        "supported_output_modalities": [
+            "text",
+            "image"
+        ],
+        "supports_function_calling": false,
+        "supports_logprobs": false,
+        "supports_minimal_reasoning_effort": true,
+        "supports_pdf_input": true,
+        "supports_prompt_caching": false,
+        "supports_reasoning": true,
+        "supports_response_schema": false,
+        "supports_system_messages": true,
+        "supports_vision": true,
+        "supports_web_search": true,
+        "tpm": 500000,
+        "web_search_billing_unit": "per_query"
     }
 }
