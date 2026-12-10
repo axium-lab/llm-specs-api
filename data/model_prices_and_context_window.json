@@ -224,15 +224,6 @@
         "supports_web_search": true,
         "vector_store_cost_per_gb_per_day": 0
     },
-    "1024-x-1024/50-steps/bedrock/amazon.nova-canvas-v1:0": {
-        "successor_model": "amazon.titan-image-generator-v1",
-        "deprecation_date": "2026-09-30",
-        "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
-        "provider": "bedrock",
-        "max_input_tokens": 2600,
-        "mode": "image_generation",
-        "output_cost_per_image": 0.06
-    },
     "1024-x-1024/50-steps/stability.stable-diffusion-xl-v1": {
         "provider": "bedrock",
         "max_input_tokens": 77,
@@ -556,26 +547,6 @@
             "/v1/images/generations"
         ],
         "supports_vision": true
-    },
-    "amazon.nova-canvas-v1:0": {
-        "successor_model": "amazon.titan-image-generator-v1",
-        "deprecation_date": "2026-09-30",
-        "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
-        "provider": "bedrock",
-        "max_input_tokens": 2600,
-        "mode": "image_generation",
-        "output_cost_per_image": 0.06,
-        "supports_nova_canvas_image_edit": true
-    },
-    "us.amazon.nova-canvas-v1:0": {
-        "successor_model": "amazon.titan-image-generator-v1",
-        "deprecation_date": "2026-09-30",
-        "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
-        "provider": "bedrock",
-        "max_input_tokens": 2600,
-        "mode": "image_generation",
-        "output_cost_per_image": 0.06,
-        "supports_nova_canvas_image_edit": true
     },
     "us.writer.palmyra-x4-v1:0": {
         "successor_model": "us.writer.palmyra-x5-v1:0",
@@ -1032,7 +1003,6 @@
         "mode": "image_generation"
     },
     "amazon.titan-image-generator-v2": {
-        "successor_model": "amazon.nova-canvas-v1:0",
         "deprecation_date": "2026-06-30",
         "input_cost_per_image": 0,
         "output_cost_per_image": 0.008,
@@ -1041,7 +1011,6 @@
         "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-titan-image-generator-g1-v2.html"
     },
     "amazon.titan-image-generator-v2:0": {
-        "successor_model": "amazon.nova-canvas-v1:0",
         "deprecation_date": "2026-06-30",
         "input_cost_per_image": 0,
         "output_cost_per_image": 0.008,
@@ -49028,6 +48997,7 @@
         "source": "https://docs.mistral.ai/models/zai-glm-5-3",
         "supports_assistant_prefill": true,
         "supports_function_calling": true,
+        "supports_logprobs": true,
         "supports_prompt_caching": true,
         "supports_reasoning": true,
         "supports_response_schema": true,
@@ -49049,6 +49019,7 @@
         "source": "https://docs.mistral.ai/models/zai-glm-5-3-flash",
         "supports_assistant_prefill": true,
         "supports_function_calling": true,
+        "supports_logprobs": true,
         "supports_prompt_caching": true,
         "supports_reasoning": true,
         "supports_response_schema": true,
@@ -49071,6 +49042,7 @@
         "source": "https://docs.mistral.ai/models/zai-glm-5-4",
         "supports_assistant_prefill": true,
         "supports_function_calling": true,
+        "supports_logprobs": true,
         "supports_prompt_caching": true,
         "supports_reasoning": true,
         "supports_response_schema": true,
@@ -49093,6 +49065,7 @@
         "source": "https://docs.mistral.ai/models/zai-glm-5-3",
         "supports_assistant_prefill": true,
         "supports_function_calling": true,
+        "supports_logprobs": true,
         "supports_prompt_caching": true,
         "supports_reasoning": true,
         "supports_response_schema": true,
@@ -49114,6 +49087,7 @@
         "source": "https://docs.mistral.ai/models/zai-glm-5-3",
         "supports_assistant_prefill": true,
         "supports_function_calling": true,
+        "supports_logprobs": true,
         "supports_prompt_caching": true,
         "supports_reasoning": true,
         "supports_response_schema": true,
@@ -49129,6 +49103,7 @@
         "source": "https://docs.mistral.ai/models/zai-glm-5-3",
         "supports_assistant_prefill": true,
         "supports_function_calling": true,
+        "supports_logprobs": true,
         "supports_prompt_caching": true,
         "supports_response_schema": true
     },
@@ -54850,7 +54825,16 @@
     },
     "nvidia_nim/thinkingmachines/inkling-2-mini": {
         "provider": "nvidia_nim",
-        "source": "https://integrate.api.nvidia.com/v1/models"
+        "max_input_tokens": 1048576,
+        "mode": "chat",
+        "source": "https://build.nvidia.com/thinkingmachines/inkling-2-mini.md",
+        "supported_endpoints": [
+            "/v1/chat/completions"
+        ],
+        "supports_function_calling": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true
     },
     "nvidia_nim/thinkingmachines/inkling-2-small": {
         "provider": "nvidia_nim",
@@ -56681,13 +56665,13 @@
         "supports_tool_choice": true
     },
     "together_ai/zai-org/GLM-5.3": {
-        "cache_read_input_token_cost": 2.6e-7,
-        "input_cost_per_token": 0.0000014,
+        "cache_read_input_token_cost": 2.34e-7,
+        "input_cost_per_token": 0.00000126,
         "provider": "together_ai",
         "max_input_tokens": 1048575,
         "max_output_tokens": 128000,
         "mode": "chat",
-        "output_cost_per_token": 0.0000044,
+        "output_cost_per_token": 0.00000396,
         "source": "https://api.together.ai/v1/models",
         "supports_function_calling": true,
         "supports_parallel_function_calling": true,
@@ -62202,6 +62186,8 @@
     },
     "wandb/deepseek-ai/DeepSeek-V3.1": {
         "cache_read_input_token_cost": 2e-7,
+        "deprecation_date": "2027-01-11",
+        "deprecation_source": "https://docs.wandb.ai/inference/lifecycle",
         "supports_reasoning": true,
         "max_input_tokens": 128000,
         "max_output_tokens": 128000,
@@ -62210,6 +62196,7 @@
         "provider": "wandb",
         "mode": "chat",
         "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+        "successor_model": "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017",
         "supports_prompt_caching": true
     },
     "wandb/meta-llama/Llama-3.3-70B-Instruct": {
@@ -74532,6 +74519,7 @@
         "supports_audio_input": true,
         "tpm": 800000,
         "rpm": 2000,
+        "successor_model": "gemini/gemini-transcribe-1",
         "supports_function_calling": false
     },
     "gemini/gemini-3.5-transcribe-live": {
@@ -74555,6 +74543,7 @@
         "supports_audio_input": true,
         "tpm": 250000,
         "rpm": 10,
+        "successor_model": "gemini/gemini-transcribe-live-1",
         "supports_function_calling": false
     },
     "vertex_ai/gemini-3.5-transcribe-preview": {
@@ -76211,11 +76200,14 @@
         "input_cost_per_token": 5e-7,
         "output_cost_per_token": 0.00000215,
         "cache_read_input_token_cost": 1e-7,
+        "deprecation_date": "2027-01-11",
+        "deprecation_source": "https://docs.wandb.ai/inference/lifecycle",
         "supports_prompt_caching": true,
         "provider": "wandb",
         "mode": "chat",
         "supports_vision": false,
-        "source": "https://wandb.ai/site/pricing/tokens/"
+        "source": "https://wandb.ai/site/pricing/tokens/",
+        "successor_model": "wandb/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B"
     },
     "wandb/OpenPipe/Qwen3-14B-Instruct": {
         "deprecation_source": "https://docs.wandb.ai/inference/lifecycle",
@@ -77462,7 +77454,7 @@
         "source": "https://deepinfra.com/tencent/Hy4-preview"
     },
     "gemini/gemini-omni-1.1-flash": {
-        "deprecation_date": "2026-12-03",
+        "deprecation_date": "2026-12-10",
         "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
         "input_cost_per_audio_token": 0.0000015,
         "input_cost_per_token": 0.0000015,
@@ -79037,7 +79029,7 @@
         "supports_reasoning": true,
         "supports_tool_choice": true,
         "successor_model": "azure_ai/deepseek-v4.1-flash-1017",
-        "deprecation_date": "2026-12-15",
+        "deprecation_date": "2027-03-06",
         "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement",
         "source": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/deepseek-v4-1-flash-is-coming-to-microsoft-foundry/4556431"
     },
@@ -100591,8 +100583,8 @@
     },
     "azure_ai/cohere-rerank-v5-pro": {
         "successor_model": "azure_ai/cohere-rerank-v4.0-pro",
-        "deprecation_date": "2027-02-12",
-        "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
+        "deprecation_date": "2027-08-10",
+        "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement",
         "input_cost_per_token": 5e-8,
         "provider": "azure_ai",
         "max_input_tokens": 32768,
@@ -100603,8 +100595,8 @@
     },
     "azure_ai/cohere-rerank-v5-fast": {
         "successor_model": "azure_ai/cohere-rerank-v4.0-fast",
-        "deprecation_date": "2027-02-12",
-        "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
+        "deprecation_date": "2027-08-10",
+        "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/concepts/model-lifecycle-retirement",
         "input_cost_per_token": 2e-8,
         "provider": "azure_ai",
         "max_input_tokens": 32768,
@@ -110497,14 +110489,14 @@
     "fal_ai/fal-ai/vidu/q4/image-to-video": {
         "provider": "fal_ai",
         "metadata": {
-            "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 720p rate; tiers without a catalog field: 540p $0.0315"
+            "comment": "per second of generated video by resolution, at the rate fal bills; fal charges x-fal-billable-units times the pricing API unit price $0.0035, and one second is 9 units at 540p, 16 at 720p and 1080p, 32 at 2K, and 64 at 4K; all five tiers measured on image-to-video against the usage API on 2026-12-10, and 720p on reference-to-video; the page lists $0.045, $0.095, $0.12, $0.19, and $0.39 per second with a 30% promotion it says ended 2026-11-30; output_cost_per_second is the default resolution 720p rate; tiers without a catalog field: 540p $0.0315"
         },
         "mode": "video_generation",
-        "output_cost_per_second": 0.0665,
-        "output_cost_per_second_1080p": 0.084,
-        "output_cost_per_second_2k": 0.133,
-        "output_cost_per_second_4k": 0.273,
-        "output_cost_per_second_720p": 0.0665,
+        "output_cost_per_second": 0.056,
+        "output_cost_per_second_1080p": 0.056,
+        "output_cost_per_second_2k": 0.112,
+        "output_cost_per_second_4k": 0.224,
+        "output_cost_per_second_720p": 0.056,
         "source": "https://fal.ai/models/fal-ai/vidu/q4/image-to-video",
         "supported_endpoints": [
             "/v1/videos"
@@ -110520,14 +110512,14 @@
     "fal_ai/fal-ai/vidu/q4/reference-to-video": {
         "provider": "fal_ai",
         "metadata": {
-            "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 720p rate; tiers without a catalog field: 540p $0.0315"
+            "comment": "per second of generated video by resolution, at the rate fal bills; fal charges x-fal-billable-units times the pricing API unit price $0.0035, and one second is 9 units at 540p, 16 at 720p and 1080p, 32 at 2K, and 64 at 4K; all five tiers measured on image-to-video against the usage API on 2026-12-10, and 720p on reference-to-video; the page lists $0.045, $0.095, $0.12, $0.19, and $0.39 per second with a 30% promotion it says ended 2026-11-30; output_cost_per_second is the default resolution 720p rate; tiers without a catalog field: 540p $0.0315"
         },
         "mode": "video_generation",
-        "output_cost_per_second": 0.0665,
-        "output_cost_per_second_1080p": 0.084,
-        "output_cost_per_second_2k": 0.133,
-        "output_cost_per_second_4k": 0.273,
-        "output_cost_per_second_720p": 0.0665,
+        "output_cost_per_second": 0.056,
+        "output_cost_per_second_1080p": 0.056,
+        "output_cost_per_second_2k": 0.112,
+        "output_cost_per_second_4k": 0.224,
+        "output_cost_per_second_720p": 0.056,
         "source": "https://fal.ai/models/fal-ai/vidu/q4/reference-to-video",
         "supported_endpoints": [
             "/v1/videos"
@@ -110657,27 +110649,6 @@
             "video"
         ]
     },
-    "fal_ai/minimax/h3-max/recast": {
-        "provider": "fal_ai",
-        "metadata": {
-            "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate"
-        },
-        "mode": "video_generation",
-        "output_cost_per_second": 0.45,
-        "output_cost_per_second_1080p": 0.45,
-        "output_cost_per_second_768p": 0.3,
-        "source": "https://fal.ai/models/minimax/h3-max/recast",
-        "supported_endpoints": [
-            "/v1/videos"
-        ],
-        "supported_modalities": [
-            "text",
-            "video"
-        ],
-        "supported_output_modalities": [
-            "video"
-        ]
-    },
     "fal_ai/minimax/h3-max/reframe-video": {
         "provider": "fal_ai",
         "metadata": {
@@ -110789,14 +110760,14 @@
     "fal_ai/blackforestlabs/flux-3-max/image-to-video": {
         "provider": "fal_ai",
         "metadata": {
-            "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 720p rate; promotional 35% off rate through 2026-12-07 (UTC) per the page; the regular rates of $0.17 (720p), $0.29 (1080p), $0.40 (2K) and $0.80 (4K) per second apply from 2026-12-08 (ruling fal-ai-promotional-rates-apply-until-promotion-ends, 2026-11-10)"
+            "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 720p rate"
         },
         "mode": "video_generation",
-        "output_cost_per_second": 0.1105,
-        "output_cost_per_second_1080p": 0.1885,
-        "output_cost_per_second_2k": 0.26,
-        "output_cost_per_second_4k": 0.52,
-        "output_cost_per_second_720p": 0.1105,
+        "output_cost_per_second": 0.17,
+        "output_cost_per_second_1080p": 0.29,
+        "output_cost_per_second_2k": 0.4,
+        "output_cost_per_second_4k": 0.8,
+        "output_cost_per_second_720p": 0.17,
         "source": "https://fal.ai/models/blackforestlabs/flux-3-max/image-to-video",
         "supported_endpoints": [
             "/v1/videos"
@@ -110812,14 +110783,14 @@
     "fal_ai/blackforestlabs/flux-3-max/text-to-video": {
         "provider": "fal_ai",
         "metadata": {
-            "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 720p rate; promotional 35% off rate through 2026-12-07 (UTC) per the page; the regular rates of $0.17 (720p), $0.29 (1080p), $0.40 (2K) and $0.80 (4K) per second apply from 2026-12-08 (ruling fal-ai-promotional-rates-apply-until-promotion-ends, 2026-11-10)"
+            "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 720p rate"
         },
         "mode": "video_generation",
-        "output_cost_per_second": 0.1105,
-        "output_cost_per_second_1080p": 0.1885,
-        "output_cost_per_second_2k": 0.26,
-        "output_cost_per_second_4k": 0.52,
-        "output_cost_per_second_720p": 0.1105,
+        "output_cost_per_second": 0.17,
+        "output_cost_per_second_1080p": 0.29,
+        "output_cost_per_second_2k": 0.4,
+        "output_cost_per_second_4k": 0.8,
+        "output_cost_per_second_720p": 0.17,
         "source": "https://fal.ai/models/blackforestlabs/flux-3-max/text-to-video",
         "supported_endpoints": [
             "/v1/videos"
@@ -110834,14 +110805,14 @@
     "fal_ai/blackforestlabs/flux-3-max/keyframes-to-video": {
         "provider": "fal_ai",
         "metadata": {
-            "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 720p rate; promotional 35% off rate through 2026-12-07 (UTC) per the page; the regular rates of $0.17 (720p), $0.29 (1080p), $0.40 (2K) and $0.80 (4K) per second apply from 2026-12-08 (ruling fal-ai-promotional-rates-apply-until-promotion-ends, 2026-11-10)"
+            "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 720p rate"
         },
         "mode": "video_generation",
-        "output_cost_per_second": 0.1105,
-        "output_cost_per_second_1080p": 0.1885,
-        "output_cost_per_second_2k": 0.26,
-        "output_cost_per_second_4k": 0.52,
-        "output_cost_per_second_720p": 0.1105,
+        "output_cost_per_second": 0.17,
+        "output_cost_per_second_1080p": 0.29,
+        "output_cost_per_second_2k": 0.4,
+        "output_cost_per_second_4k": 0.8,
+        "output_cost_per_second_720p": 0.17,
         "source": "https://fal.ai/models/blackforestlabs/flux-3-max/keyframes-to-video",
         "supported_endpoints": [
             "/v1/videos"
@@ -111061,10 +111032,10 @@
     "replicate/alibaba/wan-3": {
         "provider": "replicate",
         "mode": "video_generation",
-        "output_cost_per_second": 0.14,
-        "output_cost_per_second_1080p": 0.14,
-        "output_cost_per_second_480p": 0.035,
-        "output_cost_per_second_720p": 0.07,
+        "output_cost_per_second": 0.2,
+        "output_cost_per_second_1080p": 0.2,
+        "output_cost_per_second_480p": 0.05,
+        "output_cost_per_second_720p": 0.1,
         "source": "https://replicate.com/alibaba/wan-3"
     },
     "replicate/alibaba/wan-3-prime": {
@@ -135732,20 +135703,20 @@
         "supports_vision": true
     },
     "databricks/databricks-kimi-k3-1-pro-fast": {
-        "cache_creation_input_token_cost": 0.00000199997,
-        "cache_read_input_token_cost": 1.9999e-7,
-        "input_cost_per_token": 0.00000199997,
-        "input_dbu_cost_per_token": 0.000028571,
+        "cache_creation_input_token_cost": 0.00000399994,
+        "cache_read_input_token_cost": 3.9998e-7,
+        "input_cost_per_token": 0.00000399994,
+        "input_dbu_cost_per_token": 0.000057142,
         "provider": "databricks",
         "max_input_tokens": 1048576,
         "max_output_tokens": 1048576,
         "metadata": {
-            "notes": "Databricks publishes no rate for the Kimi K3.1 Pro Fast endpoint yet, so the rates are those of databricks-kimi-k3-1-pro, which serves the same model. Input/output cost per token is dbu cost * $0.070. Billing reads the per-token dollar fields; the '*_dbu_cost_per_token' fields are kept for reference."
+            "notes": "Input/output cost per token is dbu cost * $0.070. Billing reads the per-token dollar fields; the '*_dbu_cost_per_token' fields are the published Databricks rates, kept for reference."
         },
         "mode": "chat",
-        "output_cost_per_token": 0.00000999999,
-        "output_dbu_cost_per_token": 0.000142857,
-        "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+        "output_cost_per_token": 0.00001999998,
+        "output_dbu_cost_per_token": 0.000285714,
+        "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
         "supported_modalities": [
             "text",
             "image"
@@ -136352,6 +136323,49 @@
             "video"
         ]
     },
+    "fal_ai/alibaba/happy-wan/prime/image-to-video": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate; promotional 50% off rate through 2026-12-13 (UTC) per the page; the regular rates of $0.068 (480p), $0.14 (720p) and $0.28 (1080p) per second apply from 2026-12-14 (ruling fal-ai-promotional-rates-apply-until-promotion-ends, 2026-11-10)"
+        },
+        "mode": "video_generation",
+        "output_cost_per_second": 0.14,
+        "output_cost_per_second_1080p": 0.14,
+        "output_cost_per_second_480p": 0.034,
+        "output_cost_per_second_720p": 0.07,
+        "source": "https://fal.ai/models/alibaba/happy-wan/prime/image-to-video",
+        "supported_endpoints": [
+            "/v1/videos"
+        ],
+        "supported_modalities": [
+            "text",
+            "image"
+        ],
+        "supported_output_modalities": [
+            "video"
+        ]
+    },
+    "fal_ai/alibaba/happy-wan/prime/text-to-video": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate; promotional 50% off rate through 2026-12-13 (UTC) per the page; the regular rates of $0.068 (480p), $0.14 (720p) and $0.28 (1080p) per second apply from 2026-12-14 (ruling fal-ai-promotional-rates-apply-until-promotion-ends, 2026-11-10)"
+        },
+        "mode": "video_generation",
+        "output_cost_per_second": 0.14,
+        "output_cost_per_second_1080p": 0.14,
+        "output_cost_per_second_480p": 0.034,
+        "output_cost_per_second_720p": 0.07,
+        "source": "https://fal.ai/models/alibaba/happy-wan/prime/text-to-video",
+        "supported_endpoints": [
+            "/v1/videos"
+        ],
+        "supported_modalities": [
+            "text"
+        ],
+        "supported_output_modalities": [
+            "video"
+        ]
+    },
     "runwayml/happywan": {
         "provider": "runwayml",
         "metadata": {
@@ -136680,6 +136694,77 @@
         "supports_web_search": true,
         "supports_xhigh_reasoning_effort": true
     },
+    "fal_ai/google/nano-banana-3": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "text-to-image; fal bills this endpoint by tokens and reports the charge in the x-fal-billable-units response header, priced at output_cost_per_billable_unit dollars per unit. The page publishes no per image price, so a response without the header is not priced"
+        },
+        "mode": "image_generation",
+        "output_cost_per_billable_unit": 1,
+        "source": "https://fal.ai/models/google/nano-banana-3",
+        "supported_endpoints": [
+            "/v1/images/generations"
+        ]
+    },
+    "fal_ai/google/nano-banana-3/edit": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "image editing; fal bills this endpoint by tokens and reports the charge in the x-fal-billable-units response header, priced at output_cost_per_billable_unit dollars per unit. The page publishes no per image price, so a response without the header is not priced"
+        },
+        "mode": "image_generation",
+        "output_cost_per_billable_unit": 1,
+        "source": "https://fal.ai/models/google/nano-banana-3/edit",
+        "supported_endpoints": [
+            "/v1/images/edits",
+            "/v1/images/generations"
+        ],
+        "supports_vision": true
+    },
+    "fal_ai/google/nano-banana-3/dense-perception": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "image-to-image dense perception; fal bills this endpoint by tokens and reports the charge in the x-fal-billable-units response header, priced at output_cost_per_billable_unit dollars per unit. The page publishes no per image price, so a response without the header is not priced; served through the /fal_ai pass-through route"
+        },
+        "mode": "image_generation",
+        "output_cost_per_billable_unit": 1,
+        "source": "https://fal.ai/models/google/nano-banana-3/dense-perception"
+    },
+    "fal_ai/google/nano-banana-3/layer-decomposition": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "image-to-image layer decomposition; fal bills this endpoint by tokens and reports the charge in the x-fal-billable-units response header, priced at output_cost_per_billable_unit dollars per unit. The page publishes no per image price, so a response without the header is not priced; served through the /fal_ai pass-through route"
+        },
+        "mode": "image_generation",
+        "output_cost_per_billable_unit": 1,
+        "source": "https://fal.ai/models/google/nano-banana-3/layer-decomposition"
+    },
+    "fal_ai/google/nano-banana-3/segment": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "image-to-image segmentation; fal bills this endpoint by tokens and reports the charge in the x-fal-billable-units response header, priced at output_cost_per_billable_unit dollars per unit. The page publishes no per image price, so a response without the header is not priced; served through the /fal_ai pass-through route"
+        },
+        "mode": "image_generation",
+        "output_cost_per_billable_unit": 1,
+        "source": "https://fal.ai/models/google/nano-banana-3/segment"
+    },
+    "fal_ai/google/nano-banana-3/svg-layering": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "image-to-image SVG layering; fal bills this endpoint by tokens and reports the charge in the x-fal-billable-units response header, priced at output_cost_per_billable_unit dollars per unit. The page publishes no per image price, so a response without the header is not priced; served through the /fal_ai pass-through route"
+        },
+        "mode": "image_generation",
+        "output_cost_per_billable_unit": 1,
+        "source": "https://fal.ai/models/google/nano-banana-3/svg-layering"
+    },
+    "fal_ai/google/nano-banana-3/upsample": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "image-to-image upsampling; fal bills this endpoint by tokens and reports the charge in the x-fal-billable-units response header, priced at output_cost_per_billable_unit dollars per unit. The page publishes no per image price, so a response without the header is not priced; served through the /fal_ai pass-through route"
+        },
+        "mode": "image_generation",
+        "output_cost_per_billable_unit": 1,
+        "source": "https://fal.ai/models/google/nano-banana-3/upsample"
+    },
     "databricks/databricks-glm-5-4": {
         "cache_creation_input_token_cost": 0.0000014,
         "cache_creation_input_token_cost_priority": 0.00000245,
@@ -136714,6 +136799,65 @@
         "supports_vision": true,
         "thinking_always_on": true
     },
+    "fal_ai/sand-ai/magi-2/text-to-video": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "per second of generated video; 1080p is the only output resolution, so output_cost_per_second is the 1080p rate"
+        },
+        "mode": "video_generation",
+        "output_cost_per_second": 0.1,
+        "output_cost_per_second_1080p": 0.1,
+        "source": "https://fal.ai/models/sand-ai/magi-2/text-to-video",
+        "supported_endpoints": [
+            "/v1/videos"
+        ],
+        "supported_modalities": [
+            "text"
+        ],
+        "supported_output_modalities": [
+            "video"
+        ]
+    },
+    "fal_ai/sand-ai/magi-2/image-to-video": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "per second of generated video; 1080p is the only output resolution, so output_cost_per_second is the 1080p rate"
+        },
+        "mode": "video_generation",
+        "output_cost_per_second": 0.1,
+        "output_cost_per_second_1080p": 0.1,
+        "source": "https://fal.ai/models/sand-ai/magi-2/image-to-video",
+        "supported_endpoints": [
+            "/v1/videos"
+        ],
+        "supported_modalities": [
+            "text",
+            "image"
+        ],
+        "supported_output_modalities": [
+            "video"
+        ]
+    },
+    "fal_ai/sand-ai/magi-2/reference-to-video": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "per second of generated video; 1080p is the only output resolution, so output_cost_per_second is the 1080p rate"
+        },
+        "mode": "video_generation",
+        "output_cost_per_second": 0.1,
+        "output_cost_per_second_1080p": 0.1,
+        "source": "https://fal.ai/models/sand-ai/magi-2/reference-to-video",
+        "supported_endpoints": [
+            "/v1/videos"
+        ],
+        "supported_modalities": [
+            "text",
+            "image"
+        ],
+        "supported_output_modalities": [
+            "video"
+        ]
+    },
     "fireworks_ai/accounts/fireworks/routers/glm-5p3-flex-spot": {
         "cache_read_input_token_cost": 6.5e-8,
         "input_cost_per_token": 3.5e-7,
@@ -136730,5 +136874,459 @@
         "supports_response_schema": true,
         "supports_tool_choice": true,
         "supports_vision": false
+    },
+    "fal_ai/blackforestlabs/flux-3.1/text-to-video": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "per second of generated video by resolution, at the rate fal bills, which is half the page rate ($0.12, $0.22, $0.28, and $0.41 per second at 720p, 1080p, 1440p, and 4K); fal charges x-fal-billable-units times the pricing API unit price $0.06, and one second is 1 unit at 720p; 720p and 1080p measured against the usage API on 2026-12-09, 1440p and 4K derived from the same ratio; output_cost_per_second is the default resolution 720p rate; output_cost_per_second_2k is the 1440p rate"
+        },
+        "mode": "video_generation",
+        "output_cost_per_second": 0.06,
+        "output_cost_per_second_1080p": 0.11,
+        "output_cost_per_second_2k": 0.14,
+        "output_cost_per_second_4k": 0.205,
+        "output_cost_per_second_720p": 0.06,
+        "source": "https://fal.ai/models/blackforestlabs/flux-3.1/text-to-video",
+        "supported_endpoints": [
+            "/v1/videos"
+        ],
+        "supported_modalities": [
+            "text"
+        ],
+        "supported_output_modalities": [
+            "video"
+        ]
+    },
+    "fal_ai/blackforestlabs/flux-3.1/image-to-video": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "per second of generated video by resolution, at the rate fal bills, which is half the page rate ($0.12, $0.22, $0.28, and $0.41 per second at 720p, 1080p, 1440p, and 4K); fal charges x-fal-billable-units times the pricing API unit price $0.06, and one second is 1 unit at 720p; 720p and 1080p measured against the usage API on 2026-12-09, 1440p and 4K derived from the same ratio; output_cost_per_second is the default resolution 720p rate; output_cost_per_second_2k is the 1440p rate"
+        },
+        "mode": "video_generation",
+        "output_cost_per_second": 0.06,
+        "output_cost_per_second_1080p": 0.11,
+        "output_cost_per_second_2k": 0.14,
+        "output_cost_per_second_4k": 0.205,
+        "output_cost_per_second_720p": 0.06,
+        "source": "https://fal.ai/models/blackforestlabs/flux-3.1/image-to-video",
+        "supported_endpoints": [
+            "/v1/videos"
+        ],
+        "supported_modalities": [
+            "text",
+            "image"
+        ],
+        "supported_output_modalities": [
+            "video"
+        ]
+    },
+    "fal_ai/blackforestlabs/flux-3.1/reference-to-video": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "per second of generated video by resolution, at the rate fal bills, which is half the page rate ($0.13, $0.23, $0.30, and $0.44 per second at 720p, 1080p, 1440p, and 4K); fal charges x-fal-billable-units times the pricing API unit price $0.065, and one second is 1 unit at 720p; 720p and 1080p measured against the usage API on 2026-12-09, 1440p and 4K derived from the same ratio; output_cost_per_second is the default resolution 720p rate; output_cost_per_second_2k is the 1440p rate"
+        },
+        "mode": "video_generation",
+        "output_cost_per_second": 0.065,
+        "output_cost_per_second_1080p": 0.115,
+        "output_cost_per_second_2k": 0.15,
+        "output_cost_per_second_4k": 0.22,
+        "output_cost_per_second_720p": 0.065,
+        "source": "https://fal.ai/models/blackforestlabs/flux-3.1/reference-to-video",
+        "supported_endpoints": [
+            "/v1/videos"
+        ],
+        "supported_modalities": [
+            "text",
+            "image"
+        ],
+        "supported_output_modalities": [
+            "video"
+        ]
+    },
+    "fireworks_ai/accounts/fireworks/routers/ember-1-spot": {
+        "cache_read_input_token_cost": 1.5e-7,
+        "input_cost_per_token": 0.0000015,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "mode": "chat",
+        "output_cost_per_token": 0.0000075,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-us-spot": {
+        "cache_read_input_token_cost": 1.25e-7,
+        "input_cost_per_token": 0.00000125,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 131072,
+        "mode": "chat",
+        "output_cost_per_token": 0.00000625,
+        "reasoning_effort_levels": [
+            "low",
+            "high",
+            "max"
+        ],
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "fal_ai/alibaba/happy-wan/us/prime/text-to-video": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate; promotional 50% off rate, live on 2026-12-10 (fal charged $0.17 for a 5 second 480p video); the page prints the promotion end as January 14, 2026 at 00:00 UTC, a date already past, so the page is re-read from 2026-12-14 (the end date its sibling Prime pages printed on 2026-12-07); the regular rates of $0.068 (480p), $0.14 (720p) and $0.28 (1080p) per second apply once the promotion ends (ruling fal-ai-promotional-rates-apply-until-promotion-ends, 2026-11-10)"
+        },
+        "mode": "video_generation",
+        "output_cost_per_second": 0.14,
+        "output_cost_per_second_1080p": 0.14,
+        "output_cost_per_second_480p": 0.034,
+        "output_cost_per_second_720p": 0.07,
+        "source": "https://fal.ai/models/alibaba/happy-wan/us/prime/text-to-video",
+        "supported_endpoints": [
+            "/v1/videos"
+        ],
+        "supported_modalities": [
+            "text"
+        ],
+        "supported_output_modalities": [
+            "video"
+        ]
+    },
+    "fal_ai/alibaba/happy-wan/us/prime/image-to-video": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate; promotional 50% off rate, live on 2026-12-10 (fal charged $0.17 for a 5 second 480p video); the page prints the promotion end as January 14, 2026 at 00:00 UTC, a date already past, so the page is re-read from 2026-12-14 (the end date its sibling Prime pages printed on 2026-12-07); the regular rates of $0.068 (480p), $0.14 (720p) and $0.28 (1080p) per second apply once the promotion ends (ruling fal-ai-promotional-rates-apply-until-promotion-ends, 2026-11-10)"
+        },
+        "mode": "video_generation",
+        "output_cost_per_second": 0.14,
+        "output_cost_per_second_1080p": 0.14,
+        "output_cost_per_second_480p": 0.034,
+        "output_cost_per_second_720p": 0.07,
+        "source": "https://fal.ai/models/alibaba/happy-wan/us/prime/image-to-video",
+        "supported_endpoints": [
+            "/v1/videos"
+        ],
+        "supported_modalities": [
+            "text",
+            "image"
+        ],
+        "supported_output_modalities": [
+            "video"
+        ]
+    },
+    "fal_ai/recraft/remove-background": {
+        "provider": "fal_ai",
+        "metadata": {
+            "comment": "per successful request, one output image; served through the /fal_ai pass-through route, which sends the image_url body the endpoint needs"
+        },
+        "mode": "image_generation",
+        "output_cost_per_image": 0.01,
+        "source": "https://fal.ai/models/recraft/remove-background"
+    },
+    "fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot": {
+        "cache_read_input_token_cost": 6e-8,
+        "input_cost_per_token": 3e-7,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 262144,
+        "max_output_tokens": 32768,
+        "mode": "chat",
+        "output_cost_per_token": 0.0000012,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": false
+    },
+    "fireworks_ai/accounts/fireworks/routers/kimi-k3-us-spot": {
+        "cache_read_input_token_cost": 2.25e-7,
+        "input_cost_per_token": 0.00000225,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 131072,
+        "mode": "chat",
+        "output_cost_per_token": 0.00001125,
+        "reasoning_effort_levels": [
+            "low",
+            "high",
+            "max"
+        ],
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/glm-5p3-us-spot": {
+        "cache_read_input_token_cost": 1.95e-7,
+        "input_cost_per_token": 0.00000105,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 128000,
+        "mode": "chat",
+        "output_cost_per_token": 0.0000033,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": false
+    },
+    "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot": {
+        "cache_read_input_token_cost": 7.5e-9,
+        "input_cost_per_token": 3.75e-8,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "mode": "chat",
+        "output_cost_per_token": 1.25e-7,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_prompt_caching": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us-spot": {
+        "cache_read_input_token_cost": 2.25e-8,
+        "input_cost_per_token": 1.125e-7,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "mode": "chat",
+        "output_cost_per_token": 3.75e-7,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot": {
+        "cache_read_input_token_cost": 1.5e-8,
+        "input_cost_per_token": 7.5e-8,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 1048576,
+        "mode": "chat",
+        "output_cost_per_token": 2.5e-7,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_prompt_caching": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-us-spot": {
+        "cache_read_input_token_cost": 4.5e-9,
+        "input_cost_per_token": 2.25e-7,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 393216,
+        "mode": "chat",
+        "output_cost_per_token": 9e-7,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot": {
+        "cache_read_input_token_cost": 5e-9,
+        "input_cost_per_token": 2.5e-8,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 262144,
+        "max_output_tokens": 32768,
+        "mode": "chat",
+        "output_cost_per_token": 1e-7,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": false
+    },
+    "fireworks_ai/accounts/fireworks/routers/muse-spark-open-spot": {
+        "cache_read_input_token_cost": 7.5e-8,
+        "input_cost_per_token": 6.25e-7,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "mode": "chat",
+        "output_cost_per_token": 0.000002125,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_reasoning": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot": {
+        "cache_read_input_token_cost": 1.5e-9,
+        "input_cost_per_token": 7.5e-8,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 393216,
+        "mode": "chat",
+        "output_cost_per_token": 3e-7,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot": {
+        "cache_read_input_token_cost": 4.5e-9,
+        "input_cost_per_token": 2.25e-7,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 393216,
+        "mode": "chat",
+        "output_cost_per_token": 9e-7,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-spot": {
+        "cache_read_input_token_cost": 1e-7,
+        "input_cost_per_token": 0.000001,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 131072,
+        "mode": "chat",
+        "output_cost_per_token": 0.000005,
+        "reasoning_effort_levels": [
+            "low",
+            "high",
+            "max"
+        ],
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/qwen4-max-spot": {
+        "cache_read_input_token_cost": 3.75e-8,
+        "input_cost_per_token": 7.5e-7,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 262144,
+        "mode": "chat",
+        "output_cost_per_token": 0.00000225,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": false,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/hy4-flash-spot": {
+        "cache_read_input_token_cost": 1.5e-9,
+        "input_cost_per_token": 3.5e-8,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 524288,
+        "mode": "chat",
+        "output_cost_per_token": 1.405e-7,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "fireworks_ai/accounts/fireworks/routers/inkling-2-mini-spot": {
+        "cache_read_input_token_cost": 7.5e-9,
+        "input_cost_per_token": 7.5e-8,
+        "provider": "fireworks_ai",
+        "max_input_tokens": 1048576,
+        "mode": "chat",
+        "output_cost_per_token": 2.5e-7,
+        "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+        "supports_function_calling": true,
+        "supports_mid_conversation_system": true,
+        "supports_prompt_caching": true,
+        "supports_reasoning": true,
+        "supports_response_schema": true,
+        "supports_tool_choice": true,
+        "supports_vision": true
+    },
+    "gemini/gemini-transcribe-1": {
+        "input_cost_per_audio_token": 0.00000125,
+        "input_cost_per_token": 0.00000125,
+        "provider": "gemini",
+        "max_input_tokens": 1048576,
+        "max_output_tokens": 262144,
+        "mode": "audio_transcription",
+        "output_cost_per_token": 0.0000075,
+        "rpm": 150,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-1",
+        "supported_endpoints": [
+            "/v1/audio/transcriptions"
+        ],
+        "supported_modalities": [
+            "text",
+            "audio"
+        ],
+        "supported_output_modalities": [
+            "text"
+        ],
+        "supports_audio_input": true,
+        "supports_function_calling": false,
+        "supports_prompt_caching": false,
+        "tpm": 1000000
+    },
+    "gemini/gemini-transcribe-live-1": {
+        "input_cost_per_audio_token": 0.0000025,
+        "input_cost_per_token": 0.0000025,
+        "provider": "gemini",
+        "max_input_tokens": 32768,
+        "max_output_tokens": 8192,
+        "mode": "audio_transcription",
+        "output_cost_per_token": 0.000015,
+        "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-live-1",
+        "supported_endpoints": [
+            "/v1/realtime"
+        ],
+        "supported_modalities": [
+            "audio"
+        ],
+        "supported_output_modalities": [
+            "text"
+        ],
+        "supports_audio_input": true,
+        "supports_function_calling": false,
+        "supports_prompt_caching": false,
+        "tpm": 200000
     }
 }
