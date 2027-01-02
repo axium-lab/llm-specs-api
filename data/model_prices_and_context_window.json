@@ -42132,20 +42132,20 @@
     },
     "gemini/gemini-3.7-flash": {
         "prompt_cache_min_tokens": 4096,
-        "cache_read_input_token_cost": 7.5e-8,
-        "cache_read_input_token_cost_batches": 3.75e-8,
-        "cache_read_input_token_cost_flex": 3.75e-8,
-        "input_cost_per_token": 7.5e-7,
-        "input_cost_per_token_batches": 3.75e-7,
-        "input_cost_per_token_flex": 3.75e-7,
+        "cache_read_input_token_cost": 1.5e-7,
+        "cache_read_input_token_cost_batches": 7.5e-8,
+        "cache_read_input_token_cost_flex": 7.5e-8,
+        "input_cost_per_token": 0.0000015,
+        "input_cost_per_token_batches": 7.5e-7,
+        "input_cost_per_token_flex": 7.5e-7,
         "provider": "gemini",
         "max_input_tokens": 1048576,
         "max_output_tokens": 65536,
         "mode": "chat",
-        "output_cost_per_reasoning_token": 0.00000375,
-        "output_cost_per_token": 0.00000375,
-        "output_cost_per_token_batches": 0.000001875,
-        "output_cost_per_token_flex": 0.000001875,
+        "output_cost_per_reasoning_token": 0.0000075,
+        "output_cost_per_token": 0.0000075,
+        "output_cost_per_token_batches": 0.00000375,
+        "output_cost_per_token_flex": 0.00000375,
         "rpm": 2000,
         "source": "https://ai.google.dev/gemini-api/docs/deprecations",
         "supported_endpoints": [
@@ -42182,9 +42182,9 @@
         "supports_search_tools_with_functions": true,
         "supports_native_streaming": true,
         "tpm": 800000,
-        "input_cost_per_token_priority": 0.00000135,
-        "output_cost_per_token_priority": 0.00000675,
-        "cache_read_input_token_cost_priority": 1.35e-7,
+        "input_cost_per_token_priority": 0.0000027,
+        "output_cost_per_token_priority": 0.0000135,
+        "cache_read_input_token_cost_priority": 2.7e-7,
         "search_context_cost_per_query": {
             "search_context_size_low": 0.014,
             "search_context_size_medium": 0.014,
@@ -42198,25 +42198,6 @@
         "web_search_billing_unit": "per_query",
         "google_maps_grounding_cost_per_query": 0.014,
         "successor_model": "gemini/gemini-3.8-flash",
-        "scheduled_pricing": [
-            {
-                "effective_at": "2027-01-01T08:00:00Z",
-                "cache_read_input_token_cost": 1.5e-7,
-                "cache_read_input_token_cost_batches": 7.5e-8,
-                "cache_read_input_token_cost_flex": 7.5e-8,
-                "input_cost_per_token": 0.0000015,
-                "input_cost_per_token_batches": 7.5e-7,
-                "input_cost_per_token_flex": 7.5e-7,
-                "output_cost_per_reasoning_token": 0.0000075,
-                "output_cost_per_token": 0.0000075,
-                "output_cost_per_token_batches": 0.00000375,
-                "output_cost_per_token_flex": 0.00000375,
-                "input_cost_per_token_priority": 0.0000027,
-                "output_cost_per_token_priority": 0.0000135,
-                "cache_read_input_token_cost_priority": 2.7e-7,
-                "source": "https://ai.google.dev/gemini-api/docs/pricing"
-            }
-        ],
         "gemini_supports_function_call_id": true,
         "gemini_supports_penalty_parameters": false,
         "gemini_uses_thinking_level": true,
@@ -42225,7 +42206,7 @@
         "gemini_uses_v1alpha_api": true,
         "gemini_supports_response_json_schema": true,
         "gemini_chat_model_config": {
-            "output_cost_per_reasoning_token": 0.00000375,
+            "output_cost_per_reasoning_token": 0.0000075,
             "requires_thought_signature": true,
             "supports_function_call_id": true,
             "supports_integer_enums": true,
@@ -163466,23 +163447,14 @@
         ],
         "max_input_tokens": 1048576,
         "max_output_tokens": 65536,
-        "input_cost_per_token": 7.5e-7,
-        "output_cost_per_token": 0.00000375,
-        "cache_read_input_token_cost": 7.5e-8,
-        "input_cost_per_audio_token": 7.5e-7,
+        "input_cost_per_token": 0.0000015,
+        "output_cost_per_token": 0.0000075,
+        "cache_read_input_token_cost": 1.5e-7,
+        "input_cost_per_audio_token": 0.0000015,
         "input_cost_per_token_batches": 3.75e-7,
         "output_cost_per_token_batches": 0.000001875,
         "cache_read_input_token_cost_batches": 3.75e-8,
         "input_cost_per_audio_token_batches": 3.75e-7,
-        "scheduled_pricing": [
-            {
-                "input_cost_per_token": 0.0000015,
-                "output_cost_per_token": 0.0000075,
-                "cache_read_input_token_cost": 1.5e-7,
-                "input_cost_per_audio_token": 0.0000015,
-                "effective_at": "2027-01-01T08:00:00Z"
-            }
-        ],
         "supports_function_calling": true,
         "supports_reasoning": true,
         "reasoning_effort_levels": [
@@ -163512,19 +163484,10 @@
         ],
         "max_input_tokens": 1048576,
         "max_output_tokens": 65536,
-        "input_cost_per_token": 7.5e-7,
-        "output_cost_per_token": 0.00000375,
-        "cache_read_input_token_cost": 7.5e-8,
-        "input_cost_per_audio_token": 7.5e-7,
-        "scheduled_pricing": [
-            {
-                "input_cost_per_token": 0.0000015,
-                "output_cost_per_token": 0.0000075,
-                "cache_read_input_token_cost": 1.5e-7,
-                "input_cost_per_audio_token": 0.0000015,
-                "effective_at": "2027-01-01T08:00:00Z"
-            }
-        ],
+        "input_cost_per_token": 0.0000015,
+        "output_cost_per_token": 0.0000075,
+        "cache_read_input_token_cost": 1.5e-7,
+        "input_cost_per_audio_token": 0.0000015,
         "supports_function_calling": true,
         "supports_reasoning": true,
         "reasoning_effort_levels": [
@@ -163553,23 +163516,14 @@
         ],
         "max_input_tokens": 1048576,
         "max_output_tokens": 65536,
-        "input_cost_per_token": 7.5e-7,
-        "output_cost_per_token": 0.00000375,
-        "cache_read_input_token_cost": 7.5e-8,
-        "input_cost_per_audio_token": 7.5e-7,
+        "input_cost_per_token": 0.0000015,
+        "output_cost_per_token": 0.0000075,
+        "cache_read_input_token_cost": 1.5e-7,
+        "input_cost_per_audio_token": 0.0000015,
         "input_cost_per_token_batches": 3.75e-7,
         "output_cost_per_token_batches": 0.000001875,
         "cache_read_input_token_cost_batches": 3.75e-8,
         "input_cost_per_audio_token_batches": 3.75e-7,
-        "scheduled_pricing": [
-            {
-                "input_cost_per_token": 0.0000015,
-                "output_cost_per_token": 0.0000075,
-                "cache_read_input_token_cost": 1.5e-7,
-                "input_cost_per_audio_token": 0.0000015,
-                "effective_at": "2027-01-01T08:00:00Z"
-            }
-        ],
         "supports_function_calling": true,
         "supports_reasoning": true,
         "reasoning_effort_levels": [
@@ -163598,17 +163552,9 @@
         ],
         "max_input_tokens": 8192,
         "max_output_tokens": 16384,
-        "input_cost_per_token": 5e-7,
-        "output_cost_per_audio_token": 0.000006,
-        "output_cost_per_token": 0.000006,
-        "scheduled_pricing": [
-            {
-                "input_cost_per_token": 0.000001,
-                "output_cost_per_audio_token": 0.000012,
-                "output_cost_per_token": 0.000012,
-                "effective_at": "2027-01-01T08:00:00Z"
-            }
-        ],
+        "input_cost_per_token": 0.000001,
+        "output_cost_per_audio_token": 0.000012,
+        "output_cost_per_token": 0.000012,
         "supports_function_calling": false,
         "supports_reasoning": false,
         "supports_vision": false,
@@ -163628,17 +163574,9 @@
         ],
         "max_input_tokens": 8192,
         "max_output_tokens": 16384,
-        "input_cost_per_token": 5e-7,
-        "output_cost_per_audio_token": 0.000009,
-        "output_cost_per_token": 0.000009,
-        "scheduled_pricing": [
-            {
-                "input_cost_per_token": 0.000001,
-                "output_cost_per_audio_token": 0.000018,
-                "output_cost_per_token": 0.000018,
-                "effective_at": "2027-01-01T08:00:00Z"
-            }
-        ],
+        "input_cost_per_token": 0.000001,
+        "output_cost_per_audio_token": 0.000018,
+        "output_cost_per_token": 0.000018,
         "supports_function_calling": false,
         "supports_reasoning": false,
         "supports_vision": false,
